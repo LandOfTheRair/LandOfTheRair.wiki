@@ -32,6 +32,8 @@ Adding a new helper requires that you add one to the `server/src/helpers` area. 
 
 Adding a new entity is a bit of a process. You need to add it to the `server/src/models` folder, then to the `index.ts` file afterwards. LotR uses [`mikro-orm`](http://mikro-orm.io/) as the ORM. Some things should be straightforward to copy/paste/edit, but it might require some trial and error. Please be sure to thoroughly test your code around these areas!
 
+**NOTE**: There is no logic in models. They are only data storage. All logic is done in helpers.
+
 ## Synced Data
 
 Right now, there isn't any docs on syncing data to the client. It's WIP.
@@ -45,6 +47,8 @@ Right now, there isn't any docs on syncing data to the client. It's WIP.
 ## Interfaces / Enums / Constants
 
 Add them to the `shared/interfaces` folder in their relevant area. If there needs to be a new file, make sure `index.ts` picks it up.
+
+**NOTE**: There is no logic in models. They are only data storage. All logic is done in helpers.
 
 ## Functions
 
