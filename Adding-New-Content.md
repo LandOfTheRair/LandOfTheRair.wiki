@@ -26,7 +26,7 @@
 [Check the Content repo](https://github.com/LandOfTheRair/Content). TBD: use the modding toolkit.
 
 # Maps
-[Check the Content repo](https://github.com/LandOfTheRair/Content). TBD: use the modding toolkit. Check the Map Creation page.
+[Check the Content repo](https://github.com/LandOfTheRair/Content). TBD: use the modding toolkit. Check the [[Map Creation|Map Creation]] page.
 
 # Buffs
 TODO.
