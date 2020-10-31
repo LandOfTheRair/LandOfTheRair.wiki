@@ -71,6 +71,7 @@ only some need to be iterated over per tick, those should be isolated (damage ab
 - luck should boost crit chance
 - new threat stat that multiplies threat gained
 - Nerf item find by a divisor - every X luck should increase item find by 1. this way +1 luck isnt a linearly good +1 item find
+- cap xp gain on a map by either the max level in the game, or something for the map - probably the former
 
 # Items
 
