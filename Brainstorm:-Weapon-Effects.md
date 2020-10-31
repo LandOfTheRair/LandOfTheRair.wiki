@@ -1,1 +1,1 @@
-<insert genshin impact item effects>
+_insert genshin impact item effects_
