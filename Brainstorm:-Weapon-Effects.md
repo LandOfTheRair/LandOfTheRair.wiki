@@ -1,0 +1,1 @@
+<insert genshin impact item effects>
