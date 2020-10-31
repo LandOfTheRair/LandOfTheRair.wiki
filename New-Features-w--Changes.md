@@ -81,6 +81,7 @@ only some need to be iterated over per tick, those should be isolated (damage ab
 - gems: some gems should be limited by the SLOT they go into instead of a quantity
 - all: pad/gem enhancements should only work if the target item is <= pad item level (a level 65 gem can't go into a level 30 item)
 - corpses: corpses need to be treated just like items. player corpse cameras should maybe not move until they're ressurrected (their ghost is stuck, maybe)
+- corpses: untie npcs from corpses immediately after creating them. npc is removed when corpse is created. corpse timer should be done on the map tick, and corpses should have a "numMapTicks" or some such that indicates their decay rate.
 - bradley: Bradley cons should give HP if less than 50
 
 # Quest/World Changes
