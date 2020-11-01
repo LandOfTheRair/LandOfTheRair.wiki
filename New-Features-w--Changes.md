@@ -188,6 +188,7 @@ each craft tradeskill has an item they need to talk to (anvil, fountain, somethi
 # GM Commands
 
 - GM controls to toggle respawn speed, gold gain, etc. 
+- GM command to update content needs to pull new content and re-hash it (no more cache, no more storing it in DB)
 
 # Premium
 
