@@ -1,6 +1,6 @@
 # Tutorial
 
-- maybe giving a key is a bit too obtuse, enchant the user so they can leave the door? perma buff, door checks it? who knows.
+- maybe giving a key is a bit too obtuse, enchant the user so they can leave the door? perma buff, when they aren't in tutorial the buff goes away. remove the door?
 
 # Skill Training
 
