@@ -1,3 +1,7 @@
+# Tutorial
+
+- maybe giving a key is a bit too obtuse, enchant the user so they can leave the door? perma buff, door checks it? who knows.
+
 # Attacks
 
 - attacks with multiple elements pick the lowest resistance on the target (not hit multiple times)
