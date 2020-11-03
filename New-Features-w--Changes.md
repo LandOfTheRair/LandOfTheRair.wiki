@@ -193,6 +193,9 @@ take recipe ingredients from bags
 
 each craft tradeskill has an item they need to talk to (anvil, fountain, something) and clicking the npc box for it opens the tradeskill window
 
+# Chat
+- option to have timestamps for chat window
+
 # GM Commands
 
 - GM controls to toggle respawn speed, gold gain, etc. 
