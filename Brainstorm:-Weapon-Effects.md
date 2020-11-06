@@ -17,4 +17,6 @@ Weapon abilities need an ICD (internal cooldown) to prevent them from triggering
 - attacks have a chance of doing aoe damage (spell on hit)
 - on taking damage, generate energy shield
 - bonus damage vs enemies with less than X% HP
-- bonus damage vs enemies with more than X% hP
+- bonus damage vs enemies with more than X% HP
+- on hit: chance of (str,int,anystat)+ for X seconds
+- on kill: stat+ for X seconds
