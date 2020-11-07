@@ -100,6 +100,7 @@ only some need to be iterated over per tick, those should be isolated (damage ab
 
 # Thief Stealth
 
+- Thieves can generally be seen by things above their level. The new `stealth` attribute increases the level at which you can't be seen. `perception` increases your "sight level" by 1
 - Thieves use stealth to hide, new stat
 - buff with a timer (based on stealth value, + some arbitrary thief value)
 - slowly goes down and increases in speed as things can see you
