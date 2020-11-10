@@ -106,7 +106,6 @@ situations:
 - tooltips for macros should be live updating and more specific (hit X with a bolt of magic for Y-Z damage)
 - macro pragma to have a tooltip show up for a spell with a customized description of the spell (#spell Magic Bolt would bind it to "magic bolt" and its icon if desired)
 - directional casting: click to target a spot
-- merge skills, stats, tradeskills onto a generic "character" view (the one with the paperdoll) [kinda like the wow character screen]
 
 # AI
 
@@ -173,6 +172,7 @@ take recipe ingredients from bags
 each craft tradeskill has an item they need to talk to (anvil, fountain, something) and clicking the npc box for it opens the tradeskill window
 
 # Chat
+
 - option to have timestamps for chat window
 
 # GM Commands
