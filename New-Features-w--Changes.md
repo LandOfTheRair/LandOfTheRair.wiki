@@ -51,26 +51,6 @@ situations:
 - cast spell from item (right click->target self)
 - cast spell from item (attack->target enemy)
 
-# Buffs
-
-- track endsAt for effects so client doesnt need updates every tick for effect duration
-- Buffs should be unique per caster (instead of fighting each other) if they are debuffs. buffs should overwrite.
-- spells should not automatically overwrite anything! they should be forced to specify what they overwrite, if anything, and if they're unique (ie, don't stack) or not (allowed per caster). 
-- this would allow for effects that consume other effects to do additional damage or some such
-- store buffs by type (damage reduction, damage boosting, stat boosting, type changing) so they can be more easily iterated over. also, spells with multiple types should be more easily supported by this. spells that have no reason to exist in multiplies (buffs) should be stored as an individual node. 
-
-{
-  Truesight
-  _damage: {
-    Burning-Target1,
-    Burning-Target2
-  }
-  _outgoing: [Slayer]
-  _incoming: [Barrier, OtherBarrier]
-}
-
-only some need to be iterated over per tick, those should be isolated (damage abilities, for example). all of them will need to be checked each tick for expiration though.
-
 # Stats
 
 - Cap base stats by max level - store all level-related code in a similar place so it can all be updated when level cap is increased. base stats should not be able to exceed 25 by level 50.
