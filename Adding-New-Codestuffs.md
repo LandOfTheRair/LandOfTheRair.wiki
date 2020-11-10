@@ -30,7 +30,7 @@ Adding a new helper requires that you add one to the `server/src/helpers` area. 
 
 ## New Entity
 
-Adding a new entity is a bit of a process. You need to add it to the `server/src/models` folder, then to the `index.ts` file afterwards. LotR uses [`mikro-orm`](http://mikro-orm.io/) as the ORM. Some things should be straightforward to copy/paste/edit, but it might require some trial and error. Please be sure to thoroughly test your code around these areas!
+Adding a new entity is a bit of a process. You need to add it to the `server/src/models` folder, then to the `index.ts` file afterwards. The entity will then need to be attached to something else (probably account for shared data, or player for non-shared), which means the `accountDB.ts` file is where most hydrating/deflating logic will go.
 
 **NOTE**: There is no logic in models. They are only data storage. All logic is done in helpers.
 
