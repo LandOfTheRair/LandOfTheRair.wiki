@@ -14,8 +14,6 @@
 
 # Buffs, Spells
 
-- declare all static data in an interchange file (shared folder, yml) - buffs (static data too), items, etc. maps are still dynamic. client should import everything  where possible. books will need a new format to indicate what items refer to which pages etc
-
 - try to create data driven spells/ with building blocks:
 
   - "scaleINT(X)" and other stat scales
