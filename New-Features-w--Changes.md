@@ -193,7 +193,15 @@ each craft tradeskill has an item they need to talk to (anvil, fountain, somethi
 
 - figure out the most common encrust patterns, gems, and how many a player uses of each
 - figure out the most common rune scroll patterns and how many a player uses of each
-- anomaly detector
+
+# Anomaly Detector
+
+- check for HP over HP lv 50 max
+- check for stats above a certain threshold (40-50?)
+- too much damage
+- people with abnormal stats (damage factor, action speed) on their gear
+- check for abnormal gold gain
+- players with skills they shouldnt have (mages with restoration, warriors with magic, etc)
 
 # Mod Tools
 
