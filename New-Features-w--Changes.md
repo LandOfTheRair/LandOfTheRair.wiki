@@ -70,6 +70,7 @@ situations:
 - corpses: untie npcs from corpses immediately after creating them. npc is removed when corpse is created. corpse timer should be done on the map tick, and corpses should have a "numMapTicks" or some such that indicates their decay rate.
 - bradley: Bradley cons should give HP if less than 50
 - monsters: monsters should drop twigs and ore depending on where they are and what they are
+lairs: lairs should spawn with multiple choices for item, items can have slightly different effects or stats, but should not be randomized. for example, a tonwin sword that gives +2 str and another that gives +2 dex. maybe add a small way to do cosmetics via css to slightly change the sprite visually.
 
 # Quest/World Changes
 
@@ -103,20 +104,22 @@ situations:
 
 - Singular inventory menu with tabs (should be an option to toggle on to consolidate belt/sack/pouch into one menu)
 - add Faction reputation window
-- buffs/debuffs should popup text in lower left of map (similar to WoW +Effect messages)
+- buffs/debuffs should popup text in lower left of map (similar to WoW +Effect messages) [use the floating boxes for this]
 - tooltips for macros should be live updating and more specific (hit X with a bolt of magic for Y-Z damage)
 - macro pragma to have a tooltip show up for a spell with a customized description of the spell (#spell Magic Bolt would bind it to "magic bolt" and its icon if desired)
 - directional casting: click to target a spot
 
 # AI
 
-- enemies without a target should only move one tile at a time
+- enemies not on a path without a target should only move one tile at a time
 
 # Reputation
 
 - get reputation rewards from npcs based on faction standing, including recipes
 
 # Tradeskills
+
+all: have maps for farming tradeskills for subs/clubhouse (separate/combined?)
 
 all tradeskills will have recipes now, which can be found and learned as skill goes up
  
