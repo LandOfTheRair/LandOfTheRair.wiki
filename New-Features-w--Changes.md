@@ -69,6 +69,7 @@ situations:
 - corpses: corpses need to be treated just like items. player corpse cameras should maybe not move until they're ressurrected (their ghost is stuck, maybe)
 - corpses: untie npcs from corpses immediately after creating them. npc is removed when corpse is created. corpse timer should be done on the map tick, and corpses should have a "numMapTicks" or some such that indicates their decay rate.
 - bradley: Bradley cons should give HP if less than 50
+- monsters: monsters should drop twigs and ore depending on where they are and what they are
 
 # Quest/World Changes
 
