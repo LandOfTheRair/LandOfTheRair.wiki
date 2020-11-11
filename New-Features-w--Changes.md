@@ -4,7 +4,7 @@
 
 # Skill Training
 
-- let people spend gold on skill training
+- let people spend gold on skill training (highlight skill in green if it has payment on it)
 
 # Attacks
 
