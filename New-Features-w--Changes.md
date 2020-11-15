@@ -69,6 +69,7 @@ situations:
 - bradley: Bradley cons should give HP if less than 50
 - monsters: monsters should drop twigs and ore depending on where they are and what they are
 lairs: lairs should spawn with multiple choices for item, items can have slightly different effects or stats, but should not be randomized. for example, a tonwin sword that gives +2 str and another that gives +2 dex. maybe add a small way to do cosmetics via css to slightly change the sprite visually.
+- encrust: cannot encrust ammo
 
 ## Gems
 - gems: gems will need to be nerfed. limits will be removed.
