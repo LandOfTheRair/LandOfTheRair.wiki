@@ -63,14 +63,32 @@ situations:
 
 - weapons/armor should have a limited number of upgrade slots (vendor items = 0, lair items = 2? idk)
 - rune scrolls: will now go in a codex. bound to player, they get a new slot every 5 levels. can hold one scroll per skill in the codex
-- gems: gems will need to be nerfed. limits will be removed.
-- gems: some gems should be limited by the SLOT they go into instead of a quantity
 - all: pad/gem enhancements should only work if the target item is <= pad item level (a level 65 gem can't go into a level 30 item)
 - corpses: corpses need to be treated just like items. player corpse cameras should maybe not move until they're ressurrected (their ghost is stuck, maybe)
 - corpses: untie npcs from corpses immediately after creating them. npc is removed when corpse is created. corpse timer should be done on the map tick, and corpses should have a "numMapTicks" or some such that indicates their decay rate.
 - bradley: Bradley cons should give HP if less than 50
 - monsters: monsters should drop twigs and ore depending on where they are and what they are
 lairs: lairs should spawn with multiple choices for item, items can have slightly different effects or stats, but should not be randomized. for example, a tonwin sword that gives +2 str and another that gives +2 dex. maybe add a small way to do cosmetics via css to slightly change the sprite visually.
+
+## Gems
+- gems: gems will need to be nerfed. limits will be removed.
+- gems: some gems should be limited by the SLOT they go into instead of a quantity
+
+typical spread:
+- AC (armor, shield)
+- hp/mp (bracer, sash) 
+- hpregen/mpregen (bracer, ring)
+- defense (robe, ring)
+- offense (robe, ring)
+- stealth (robe)
+- perception (helm)
+- healing (bracer, amulet)
+- damage boost (weapon, gloves)
+- damage resist (shield, helm, robes)
+- int/wis/wil (amulet, ring)
+- dex/str/agi (boots, gloves, ring)
+- con/cha/luk (earring)
+- attack effect (weapon)
 
 # Quest/World Changes
 
