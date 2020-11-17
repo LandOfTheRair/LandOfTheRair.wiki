@@ -94,6 +94,7 @@ typical spread:
 - No XP gain past map cap (or, gain +1 to signify something is happening)
 - Green NPCs should be able to take damage/die and be on a 5 minute respawn timer
 - offes/deffes/etc should only be able to act on a certain type of item each, instead of allowing them to increase every item. they should also add upgrades to item upgrade slots maybe (?). removing these upgrades would destroy them
+- npcs should have a static set of names to draw from, which can reference players. one thing to do is grab a dump of all names from IL3/4 and filter those out into workable names.
 
 # Thief Stealth
 
