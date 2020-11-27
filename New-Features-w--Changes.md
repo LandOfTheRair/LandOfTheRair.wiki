@@ -21,24 +21,6 @@ all "recent" effects should not have their own independent thing, each effect sh
 - add transform spells ("become an avatar of X, +Y stats")
 - AoE attacks should check x/y for monsters instead of looping over all
 
-# Spell Targetting
-
-better determine casting/cast targets so using an item and casting a spell don't cause weird situations
-
-maybe "canTargetSelf" needs to be a flag for some spells? maybe attackEffect and useEffect need to be separate? if that's the case, gems need to say whether something is an attackEffect or useEffect and old items will need to be updated)
-
-there may also need to be a wearEffect for effects that cast on equip. this would be different from a normal useEffect in that useEffect when worn would be able to be cast, whereas wearEffect would be cast on the user when equipped.
-
-situations:
-
-- cast spell from equipping (auto-equip->cast)
-- cast spell from equipment (equip->cast)
-- cast spell from macro (click->click target)
-- cast spell from macro w/ directions (click, type dir)
-- cast spell on self (click->right click)
-- cast spell from item (right click->target self)
-- cast spell from item (attack->target enemy)
-
 # Stats
 
 - Cap base stats by max level - store all level-related code in a similar place so it can all be updated when level cap is increased. base stats should not be able to exceed 25 by level 50.
