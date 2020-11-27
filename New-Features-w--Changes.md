@@ -14,19 +14,9 @@
 
 # Buffs, Spells
 
-- try to create data driven spells/ with building blocks:
-
-  - "scaleINT(X)" and other stat scales
-  - "revive"
-  - range(x)
-
 all "recent" effects should not have their own independent thing, each effect should also be data driven and able to be changed at runtime
 
-# Spells
-
-- Skills get a cast modifier (rating?) instead of using stats. When using a skill, the modifier is calculated by using skills/stats (which is then used to derive duration and damage).
 - Trait bonuses are added AFTER the rating.
-- spell accuracy, similar to normal accuracy, but scales based on int/wis (class-based). should not affect buffs or heal spells
 - rip channeled spells out of buffs and make them into cast bars
 - add transform spells ("become an avatar of X, +Y stats")
 - AoE attacks should check x/y for monsters instead of looping over all
