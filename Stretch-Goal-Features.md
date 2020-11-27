@@ -2,7 +2,18 @@ This page lists some ideas that might be fun or interesting, but are backburnere
 
 ## Cool New Ideas
 
-Multi-Server / Host Tools
+### Subclasses
+
+- Surveyor: Has abilities that affect mining node spawns. Perhaps they can speed up spawns, improve the quality of nodes, or spawn special surveyor-only nodes. Perhaps they have buffs that make gathering easier or better for other players.
+- Entertainer: Has access to entertainer-only emotes. Uses special “performances” (perhaps long, multi-round emotes or something else? Animations would be fun) in town to give players small but meaningful buffs. Maybe a small bonus to skill or exp gain, “rested experience” after seeing a performance.
+- Crier: Has special interactions and quest chains in each town that trigger either town events or temporary quests for adventurers. Maybe a combination of the two.
+- Warden: Has abilities that affect the local wildlife. Maybe they can increase their spawn rate or use “tracking” abilities to spawn elite or challenging enemies with good drops or quest rewards.
+- Militia: Has abilities that bolster the town’s defenses against local hostiles, and perhaps a bigger part in the town defense during events like town raids (like in Aleria in Drakkar).
+- Seer: Has the ability to read fortunes for other players, giving them small boons or better chance at rare drops, etc. Maybe a fortune reveals a random occurrence currently in game (a BNR is spawned in M-2 right now). Maybe has a crystal ball they can use to scry other players, so they can watch people play from town.
+- Merchant: Has the ability to open a shop in a designated area of town to sell wares to other players. Perhaps has access to a black market of NPCs where they can procure or deal in rarer or merchant-obtainable-only items.
+
+
+### Multi-Server / Host Tools
 
 There should be a way for multiple servers to co-exist, and connect to each other. Probably a GM command to create a portal to a particular IP address. This would allow individual players to create content, host it, and test it on their own. It would also be possible to let a GM link their world up so other players could test it more easily.
 
@@ -19,7 +30,6 @@ It is a simple form of sharding (neverwinter nights does this).
 These ideas are 100% happening, but haven't been fully formulated yet:
 - Set Bonuses - items that work well in a set give a further bonus - sets should be restricted to at most 3 pieces so they don't ruin the horizontal progression of the game - possibly a jewelry, held item (weapon/shield), and armor item. this would let you mix and match sets for a good combo. also, sets could possibly drop in multiple pieces (so, an armor could drop, a boots could drop, gloves could drop - but only one of them would be needed for the set). set bonuses would be any 3 items, but more might exist in the set. There should be a new "set bonuses" yml file that contains all sets in the game, and the bonuses, for easy lookup. There isn't really a reason to attach them to the items themselves. The new yml file should have a reversed lookup though so when adding items up, it can be easily deduced what sets have how many pieces.
 - items that gain xp and have static growth. they can be raised at a trinket npc. also, this is the trinket slot, and will be unique to trinkets.
-- modal npc chat for all npcs. ability to present items to npcs. there will have to be support for hidden dialog options based on whether you have an item in sack, hands, etc.
 - overlay while hidden that shows what enemies can see you and which ones cannot. maybe a little eye symbol rendered on the map?
 - holiday events: Valentine's, St Patrick's, Easter, 4th of July, Halloween, Christmas, November, back to school, new years, all items should expire after 30 days, and all events should last 30 days. possible ideas:
    - each event could have a specific map that opens up during the season
