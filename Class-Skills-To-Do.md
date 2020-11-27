@@ -8,6 +8,7 @@ Healer:
 
 Healer/Diviner:
 
+- CrushingAffliction (more afflict, or something?)
 - TotemSpecialty
 - NecroticFocus
 - Push
@@ -15,16 +16,18 @@ Healer/Diviner:
 - Dispel
 - Light
 - HolyAffliction
-- HolyFire
+- HolyFire (add blind as a possible effect)
+- Putrid Cloud - drop disease AOE on spot, 3x3, people take damage by walking in (lasts 10 rounds)
+- Augment Flesh - gain flat damage resistance
 
 Healer/Druid:
 
 - NatureSpirit
 - Augury
 - FindFamiliar
-- FindFamiliar Light
-- FindFamiliar Aqua
-- FindFamiliar Nature
+- FindFamiliar Light (+int)
+- FindFamiliar Aqua (+wis)
+- FindFamiliar Nature (+dex)
 - Snare
 - Improved Snare
 - Daze
@@ -37,8 +40,9 @@ Healer/Druid:
 - Blind
 - Debiliating Disease
 - Contagious Plague
+- Thorns (poison anyone who attacks in melee)
 
-Healer/Bard:
+Healer/Oracle (Bard->Oracle):
 
 - Aid
 - Effective Supporter
@@ -53,6 +57,11 @@ Healer/Bard:
 - PWBN
 - PWBFr
 - PWBFi
+- CrownOfTheSun - +str,+dex,+fire damage resist (cancels moon cloak)
+- CloakOfTheMoon - +int,+wis,+ice damage resist (cancels sun crown)
+- Astral Cycle (unlocks sun/moon buff)
+- Sun Buff (boosts with fire attacks, when it hits 100%, turns into buff that boosts offense, fire damage, healing)
+- Moon Buff (boosts with necrotic attacks, when it hits 100%, turns into a buff that boosts defense, necrotic damage, healing)
 
 Healer/Ancient:
 
@@ -73,21 +82,27 @@ Mage:
 - Teleport
 - Expanded Memory
 - Mass Teleport
-
-Mage/Protector:
-
 - Wand Specialty
 - TrueSight
-- BarWater
+- BarWater (rename to Water Breathing)
 - Darkness
 - DarkVision
 - BarFire
 - BarFrost
+- Magic Mirror (chance to reflect spells back - new stat, magicReflectChance)
+
+Mage/Evoker:
+- Strength Stance (all spells cost 2x mana but deal ~50% more damage)
+- Mirror Stance (all spells cost 2x mana, deal 50% less damage and hit a random other target in view)
+- Concentration Stance (all debuff spells cost 2x mana, but debuffs last 2x as long)
+- Mindblast Stance (all ST spells hit a 3x3 AoE)
 - Protection
 - Absorption
 - Mitigating Magic
 - Invisibility
 - Haste
+- Totem of Offense (drops a totem that buffs aoe for offense/accuracy - one rune at a time, stationary, can be killed)
+- Totem of Defense (drops a totem that buffs aoe for defense/mitigation - one rune at a time, stationary, can be killed)
 
 Mage/Elementalist:
 
@@ -103,6 +118,8 @@ Mage/Elementalist:
 - Forged Fire
 - FireMist Widen
 - Firethorns
+- FireStorm (aoe fire that lasts 10 rounds)
+- IceStorm (aoe ice that lasts 10 rounds)
 
 Mage/Battlemage:
 
@@ -127,6 +144,9 @@ Mage/Battlemage:
 - Imbue Flame
 - Imbue Frost
 - Imbue Energy
+- Conjure Blade (conjure a weapon to fight with, can dual wield, scales)
+- Magic Hammer (convert all energy damage to melee damage)
+- Conjure Shield (conjure a shield to fight with)
 
 Mage/Ancient: 
 
@@ -147,6 +167,8 @@ Warrior/Duelist:
 - Improved Boost
 - Boosted Boost
 - Improved Boosted Boost
+- Main Gauche (+block chance when dual wielding)
+- Sunder Defense (Attacks damage armor)
 
 Warrior/Monk:
 
@@ -162,6 +184,8 @@ Warrior/Monk:
 - Rapidpunch
 - Improved Rapidpunch
 - Improved Sweep
+- Turtle Stance (+block, +dodge)
+- Tiger Stance (+accuracy, +damage%)
 
 Warrior/Paladin:
 
@@ -179,6 +203,14 @@ Warrior/Paladin:
 - Multitarget
 - Multifocus
 - Improved Multifocus
+- Hallowed Strike (ST, aoe 3x3 on target, fire damage DoT)
+- Aegis (+weapon block, fire thorns)
+- Aura of Protection (+Defense, +MP Regen)
+- Aura of Conviction (+Offense, +HP Regen)
+- Mocking Shout (provoke becomes aoe)
+- Mirror Shield (shields can reflect spells)
+- Deft Healing (auto drink potions when below a threshold)
+- Retaliation (after blocking, increase offense/accuracy for a short time)
 
 Warrior/Ancient:
 
@@ -189,18 +221,21 @@ Thief:
 
 None
 
-Thief/Ninja:
+Thief/Bard (Ninja -> Bard):
 
-- Shadow Sheath
-- TrueSight
-- Darkness
-- Darkness Widen
-- Shadow Clones
-- Shadow Meld
+- Encore (physical attack that makes song last longer)
+- Echoing Aria (allies in range get thorns)
+- Deadly Dirge (AoE Necrotic damage)
+- Nightmare Serenade (AoE -phys, -mag resist)
+- Sonata of Refuge (AoE +phys, +mag resist)
+- Power Ballad (AoE +STR/INT/WIS)
+- Wistful Fugue (AOE -DEX/-AGI/-WIL)
+- Tranquil Trill (heal allies each tick)
 
 Thief/Rogue:
 
 - Identify
+- Appraise
 - Transmute
 - Eagle Eye
 - Disguise
@@ -215,6 +250,9 @@ Thief/Rogue:
 - Stronger Traps
 - Wider traps
 - Advanced traps
+- Caltrops (AoE phys damage, 10 rounds aoe)
+- Incendiary Bomb (AoE fire damage, 10 rounds aoe)
+
 
 Thief/Assassin:
 
@@ -233,6 +271,14 @@ Thief/Assassin:
 - Recuperating Debilitation
 - Enhanced Applications
 - Assassinate
+- Shadow Sheath
+- TrueSight
+- Darkness
+- Darkness Widen
+- Shadow Clones
+- Shadow Meld
+- Chain Kunai (pull + deal damage)
+- Blur (+agi, +dodge) - negate next X physical hits instead maybe?
 
 Thief/Ancient:
 
