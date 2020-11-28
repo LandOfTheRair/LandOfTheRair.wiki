@@ -28,6 +28,13 @@ An action in the context of LotR is anything that the client and server interact
 
 Adding a new helper requires that you add one to the `server/src/helpers` area. Possibly, you might find a subfolder that fits your helper (it should be categorized somehow). Remember to add it to the `index.ts` file. You will also need to go to `core/Game.ts` and add it to the constructor, then again to the `initOrder` array below it.
 
+## New Spell
+
+* Add a macro entry in `Content/macros` (only if this spell is macroable - doesn't apply to NPC spells for example)
+* Add a spell entry in `Content/spells`
+* Add a skill entry in `server/helpers/game/skills` (this links the macro to the game)
+* Add a spell entry in `server/helpers/game/spells` (this links the spell to the game)
+
 ## New Entity
 
 Adding a new entity is a bit of a process. You need to add it to the `server/src/models` folder, then to the `index.ts` file afterwards. The entity will then need to be attached to something else (probably account for shared data, or player for non-shared), which means the `accountDB.ts` file is where most hydrating/deflating logic will go.
