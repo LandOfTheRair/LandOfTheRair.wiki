@@ -22,7 +22,6 @@ all "recent" effects should not have their own independent thing, each effect sh
 
 # Stats
 
-- Cap base stats by max level - store all level-related code in a similar place so it can all be updated when level cap is increased. base stats should not be able to exceed 25 by level 50.
 - offense/defense should only add bonuses based on opponents offense/defense to make stacking it to infinity less valuable. it should add only bonuses, and only if you're better than the target. it should cap at +25% offense/defense values (probably)
 - Make all luck rolls have a modifier starting with 10, multiply top and bottom by 10 so it cans be made slightly negative. Also, make sure it's a min of 1 always. 
 - luck should boost crit chance
