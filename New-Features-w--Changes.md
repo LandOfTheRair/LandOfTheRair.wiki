@@ -9,7 +9,6 @@
 # Attacks
 
 - attacks with multiple elements pick the lowest resistance on the target (not hit multiple times)
-- synergize melee attack helper. pick an item, and when trying to fumble, grab it from anywhere. also, do not let a single attack proceed if the item cannot be used.
 - When doing/taking damage, track a series of middleware for calculating what to apply of each damage type. Some middleware should be pushed, some shifted (attributes pushed, for example, so they are calculated last). The middleware should transform a hash { [damageType]: number }
 
 # Buffs, Spells
@@ -40,6 +39,7 @@ all "recent" effects should not have their own independent thing, each effect sh
 - monsters: monsters should drop twigs and ore depending on where they are and what they are
 lairs: lairs should spawn with multiple choices for item, items can have slightly different effects or stats, but should not be randomized. for example, a tonwin sword that gives +2 str and another that gives +2 dex. maybe add a small way to do cosmetics via css to slightly change the sprite visually.
 - encrust: cannot encrust ammo
+- monsters: should have potions in sack and use them periodically. ExactHeal should work differently for monsters.
 
 ## Gems
 - gems: gems will need to be nerfed. limits will be removed.
@@ -70,12 +70,6 @@ typical spread:
 
 # Thief Stealth
 
-- Thieves can generally be seen by things above their level. The new `stealth` attribute increases the level at which you can't be seen. `perception` increases your "sight level" by 1
-- Thieves use stealth to hide, new stat
-- buff with a timer (based on stealth value, + some arbitrary thief value)
-- slowly goes down and increases in speed as things can see you
-- leaving stealth will slowly regen it to full (maybe requires a hidden/bar value instead of buff)
-- hide is a learned skill; all classes get a unique "skill" they can learn (conj, rest, thievery, ???); something has to get cut display-wise
 - some skills can boost stealth to stay hidden longer
 - some skills can lower stealth so you can combo to do damage, then regen
 - some skills can consume stealth to do more damage
@@ -93,10 +87,6 @@ typical spread:
 # UI
 
 - Singular inventory menu with tabs (should be an option to toggle on to consolidate belt/sack/pouch into one menu)
-- add Faction reputation window
-- buffs/debuffs should popup text in lower left of map (similar to WoW +Effect messages) [use the floating boxes for this]
-- tooltips for macros should be live updating and more specific (hit X with a bolt of magic for Y-Z damage)
-- macro pragma to have a tooltip show up for a spell with a customized description of the spell (#spell Magic Bolt would bind it to "magic bolt" and its icon if desired)
 - directional casting: click to target a spot
 
 # AI
