@@ -1,6 +1,3 @@
-# Tutorial
-
-- maybe giving a key is a bit too obtuse, enchant the user so they can leave the door? perma buff, when they aren't in tutorial the buff goes away. remove the door?
 
 # Skill Training
 
@@ -65,7 +62,7 @@ typical spread:
 - No XP gain past map cap (or, gain +1 to signify something is happening)
 - Green NPCs should be able to take damage/die and be on a 5 minute respawn timer
 - offes/deffes/etc should only be able to act on a certain type of item each, instead of allowing them to increase every item. they should also add upgrades to item upgrade slots maybe (?). removing these upgrades would destroy them
-- npcs should have a static set of names to draw from, which can reference players. one thing to do is grab a dump of all names from IL3/4 and filter those out into workable names.
+- maps should have one or two rare spawns that can spawn at any normal spawner that appear after a lot of x kills for monsters (track this on map state). Should have unique drops for multiple classes
 
 # Thief Stealth
 
