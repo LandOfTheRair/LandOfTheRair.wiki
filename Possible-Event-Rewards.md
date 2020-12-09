@@ -14,3 +14,4 @@ Whenever we host an event, of course we want to give away prizes. So, this page 
 * Item with more enchantment slots.
 * Custom event currency w/ custom shops.
 * Permanently teach someone a spell.
+* Omni-slot gems.
