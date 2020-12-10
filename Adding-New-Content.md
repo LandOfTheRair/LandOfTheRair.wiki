@@ -16,6 +16,25 @@
 # Items
 [Check the Content repo](https://github.com/LandOfTheRair/Content). TBD: use the modding toolkit.
 
+## Gems
+
+In general, gems that give encrust stats follow this pattern:
+
+* AC (armor, shield)
+* hp/mp (bracer, sash)
+* hpregen/mpregen (bracer, ring)
+* defense (robe, ring)
+* offense (robe, ring)
+* stealth (robe)
+* perception (helm)
+* healing (bracer, amulet)
+* damage boost (weapon, gloves)
+* damage resist (shield, helm, robes)
+* int/wis/wil (amulet, ring)
+* dex/str/agi (boots, gloves, ring)
+* con/cha/luk (earring)
+* attack effect (weapon)
+
 # NPCs
 [Check the Content repo](https://github.com/LandOfTheRair/Content). TBD: use the modding toolkit.
 
