@@ -49,10 +49,6 @@ lairs: lairs should spawn with multiple choices for item, items can have slightl
 - some skills can lower stealth so you can combo to do damage, then regen
 - some skills can consume stealth to do more damage
 
-# Warrior Stamina
-
-- Warriors use stamina to cast skills
-
 # Open World Bosses
 
 - Defeating an open world boss should impact the world somehow (different spawns, safer areas, npc chatter that refers to killers, etc) 
