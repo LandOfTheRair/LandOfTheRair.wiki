@@ -52,7 +52,7 @@ lairs: lairs should spawn with multiple choices for item, items can have slightl
 # Open World Bosses
 
 - Defeating an open world boss should impact the world somehow (different spawns, safer areas, npc chatter that refers to killers, etc) 
-- Bosses should have a rare spawn that spawns 1% of the time. 
+- Bosses should have a rare spawn that spawns 1% of the time (multi-spawn, stronger stat spawn, different mob, etc). 
 - Bosses have attributes (frustrated, strong, etc) that give them random bonuses at spawn. Can be stats, skills, etc. But not gear. 
 
 # UI
