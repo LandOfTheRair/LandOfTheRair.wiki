@@ -24,6 +24,7 @@ This page lists possible traits that might appear for a class in the future. Som
 * Chance of not consuming arrows on shot
 * Hide from 1 tile further away
 * % chance to not use arrows
+* + Hide Regen based on mpregen (10% or so?)
 
 # Warrior
 
@@ -41,6 +42,7 @@ This page lists possible traits that might appear for a class in the future. Som
 * X (33/66/100)% chance of gaining Y HP regen when you kill something
 * Chance of sundering armor (-X% AC/defense) on hit [maybe a skill for this]
 * Items that lower penalty of multi skills (boots for monk, gloves for general)
+* + Rage regen based on mpregen (10% or so?)
 
 # Healer
 * Chance of healing someone as they die automatically
