@@ -139,6 +139,10 @@ each craft tradeskill has an item they need to talk to (anvil, fountain, somethi
 
 - material pouch silver purchase (auto move materials from sack to material bag)
 
+# Solokar
+
+- https://github.com/LandOfTheRair/dungeon
+
 # Achievement system
 
 - add one w/ points that can be used for stuff
