@@ -117,8 +117,6 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 
 These ideas are on the chopping block, and will probably not be happening (but are kept here until a firm decision is made):
 
-- Quest Log
-- a possible gem compressor which lets gems exist as a stack  (for storage, used in encrusting) **probably not needed anymore**
 - succor pouch (pouch just for succor - possibly, instead, succors do not take up any physical space and you can click to go to a place) **not keen on making another container just for this**
 - Key ring (pouch just for keys - possibly, instead, keys do not take up any space physically) **will be using keys sparingly where possible**
 - mail system **value add is too low**
