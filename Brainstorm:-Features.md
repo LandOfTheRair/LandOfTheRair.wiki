@@ -2,7 +2,16 @@ This page lists some ideas that might be fun or interesting, but are backburnere
 
 ## Cool New Ideas
 
-Multi-Server / Host Tools
+### Subclasses
+- Surveyor: Has abilities that affect mining node spawns. Perhaps they can speed up spawns, improve the quality of nodes, or spawn special surveyor-only nodes. Perhaps they have buffs that make gathering easier or better for other players.
+- Entertainer: Has access to entertainer-only emotes. Uses special “performances” (perhaps long, multi-round emotes or something else? Animations would be fun) in town to give players small but meaningful buffs. Maybe a small bonus to skill or exp gain, “rested experience” after seeing a performance.
+- Crier: Has special interactions and quest chains in each town that trigger either town events or temporary quests for adventurers. Maybe a combination of the two.
+- Warden: Has abilities that affect the local wildlife. Maybe they can increase their spawn rate or use “tracking” abilities to spawn elite or challenging enemies with good drops or quest rewards.
+- Militia: Has abilities that bolster the town’s defenses against local hostiles, and perhaps a bigger part in the town defense during events like town raids (like in Aleria in Drakkar).
+- Seer: Has the ability to read fortunes for other players, giving them small boons or better chance at rare drops, etc. Maybe a fortune reveals a random occurrence currently in game (a BNR is spawned in M-2 right now). Maybe has a crystal ball they can use to scry other players, so they can watch people play from town.
+- Merchant: Has the ability to open a shop in a designated area of town to sell wares to other players. Perhaps has access to a black market of NPCs where they can procure or deal in rarer or merchant-obtainable-only items.
+
+### Multi-Server / Host Tools
 
 There should be a way for multiple servers to co-exist, and connect to each other. Probably a GM command to create a portal to a particular IP address. This would allow individual players to create content, host it, and test it on their own. It would also be possible to let a GM link their world up so other players could test it more easily.
 
@@ -19,7 +28,6 @@ It is a simple form of sharding (neverwinter nights does this).
 These ideas are 100% happening, but haven't been fully formulated yet:
 - Set Bonuses - items that work well in a set give a further bonus - sets should be restricted to at most 3 pieces so they don't ruin the horizontal progression of the game - possibly a jewelry, held item (weapon/shield), and armor item. this would let you mix and match sets for a good combo. also, sets could possibly drop in multiple pieces (so, an armor could drop, a boots could drop, gloves could drop - but only one of them would be needed for the set). set bonuses would be any 3 items, but more might exist in the set. There should be a new "set bonuses" yml file that contains all sets in the game, and the bonuses, for easy lookup. There isn't really a reason to attach them to the items themselves. The new yml file should have a reversed lookup though so when adding items up, it can be easily deduced what sets have how many pieces.
 - items that gain xp and have static growth. they can be raised at a trinket npc. also, this is the trinket slot, and will be unique to trinkets.
-- modal npc chat for all npcs. ability to present items to npcs. there will have to be support for hidden dialog options based on whether you have an item in sack, hands, etc.
 - overlay while hidden that shows what enemies can see you and which ones cannot. maybe a little eye symbol rendered on the map?
 - holiday events: Valentine's, St Patrick's, Easter, 4th of July, Halloween, Christmas, November, back to school, new years, all items should expire after 30 days, and all events should last 30 days. possible ideas:
    - each event could have a specific map that opens up during the season
@@ -42,7 +50,8 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - runewriting interface where you can stockpile scrolls and ink and supply blood to get scrolls (and also, weapon/scroll -> imbue)
 - more bag space in the form of "tabs" (the current silver implementation would change to a new tab). there would be pages of sack space instead of the one page. pages would still be 25. there would be quests to unlock or upgrade bag space.
 - a tablet interface
-- loot boxes that require keys
+- shouts for certain events like in pso2 (dying, dead, need healing, etc)
+- loot boxes that require keys (black lion chest for example)
 - disintegrate, passwall, door. possible implementation: have a specific "passable" region, where you can interact with certain walls. if a wall is passable, it: can be made into a door (which is removed when the door is closed), can be walked through with passwall, and can be disintegrated or blasted (which changes the sprite for a while, makes it walkable, and makes it visible)
 - monsters casting power words and revive
 - item locks. you should be able to use a command to lock or unlock an item. if it's locked, people cannot enchant it, forge it, or alchemize (or any trade skill) without it being unlocked (unless they own the item). it should be prevented from going into the container by Container#canAddToContainer (only for trade skill containers), instead of requiring lock checks on all of the related functions.
@@ -80,7 +89,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
   - Regen Rock, buy for 100s or find randomly in the world
   - buy 100RP for all characters
   - buy a compass which allows you to see your current x,y and the last x,y(s) you died at
-- guild halls - Guilds could get their own instanced guild hall (which would requireGuild instead of requireParty on entrance). Buildings? Building levels? Crafters? Upgradeable? Possibly, guilds are account-wide instead of character-specific. It should be planned that there be multiple guild halls and a guild can choose one. Guilds have a bank that can hold gold, and they can spend gold to recruit merchants of varying types and qualities (for example, a basic potion vendor might cost 5000 gold + 100 / wk, but a better potion vendor would cost 50000 and 5000 / wk). Perhaps that can also pay to "excavate" more space in a guild hall, unlocking more space to place more merchants or trainers. Perhaps merchants just cost a lot to recruit, and you can buy upgrades for them? There could also be a tavern keep or some such that sells an undispellable 24h guild buff (one can only be active at a time, but there would be many, such as +10% XP, +10% AXP, +10% skill gain, etc). there should also be a guild manager npc here
+- guild halls - Guilds could get their own instanced guild hall (which would requireGuild instead of requireParty on entrance). Buildings? Building levels? Crafters? Upgradeable? Possibly, guilds are account-wide instead of character-specific. It should be planned that there be multiple guild halls and a guild can choose one. Guilds have a bank that can hold gold, and they can spend gold to recruit merchants of varying types and qualities (for example, a basic potion vendor might cost 5000 gold + 100 / wk, but a better potion vendor would cost 50000 and 5000 / wk). Perhaps that can also pay to "excavate" more space in a guild hall, unlocking more space to place more merchants or trainers. Perhaps merchants just cost a lot to recruit, and you can buy upgrades for them? There could also be a tavern keep or some such that sells an undispellable 24h guild buff (one can only be active at a time, but there would be many, such as +10% XP, +10% AXP, +10% skill gain, etc). there should also be a guild manager npc here. allow people to pay for custom guild halls (if desired, otherwise they get default instance) and custom NPCs (20$ / npc, cost of hall depends on size). players could create custom npcs with custom shops, and have a custom guild currency that could only be used at their guild shop, which guild leaders could give out
 - manually arrange sack, belt, pouch option (would require server intervention and autoFix to not be running)
 
 ## Future Holiday Ideas
@@ -106,8 +115,6 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 
 These ideas are on the chopping block, and will probably not be happening (but are kept here until a firm decision is made):
 
-- Quest Log
-- a possible gem compressor which lets gems exist as a stack  (for storage, used in encrusting) **probably not needed anymore**
 - succor pouch (pouch just for succor - possibly, instead, succors do not take up any physical space and you can click to go to a place) **not keen on making another container just for this**
 - Key ring (pouch just for keys - possibly, instead, keys do not take up any space physically) **will be using keys sparingly where possible**
 - mail system **value add is too low**
