@@ -36,6 +36,7 @@ There **must** be a gutter (margin) of 4 tiles on each edge of the map (see any 
 
 Each map should have these map layers (in order; if you copy a map, they will be):
 
+1. ZLayer - this is an object layer that uses *only* rectangle objects. It's used to help the game understand your verticality (up/down). Rectangle objects should have a single `z` property set to the number of the verticality (up stairs = +1, etc). If there is nothing present, it is assumed to be 0 (flat).
 1. SpawnerZones - this is an object layer that uses *only* rectangle objects. It's used to help the game understand where creatures are bunched up. You shouldn't add anything to it.
 2. Succorport - this is an object layer that uses *only* rectangle objects. The rectangle object name sets the region name in succor/teleport.
 3. BackgroundMusic - this is an object layer that uses *only* rectangle objects. The rectangle object name sets the BGM played in the region.
