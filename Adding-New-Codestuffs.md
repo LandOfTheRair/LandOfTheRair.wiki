@@ -30,10 +30,10 @@ Adding a new helper requires that you add one to the `server/src/helpers` area. 
 
 ## New Spell
 
-* Add a macro entry in `Content/macros` (only if this spell is macroable - doesn't apply to NPC spells for example)
-* Add a spell entry in `Content/spells`
+* Add a macro entry in `Content/stem` (fill in the `spell`, `trait`, `effect`, and `macro` as needed)
 * Add a skill entry in `server/helpers/game/skills` (this links the macro to the game)
 * Add a spell entry in `server/helpers/game/spells` (this links the spell to the game)
+* Add a spell entry in `server/helpers/game/effects` (if needed; this links the spell effect to the game)
 
 ## New Entity
 
