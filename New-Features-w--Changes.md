@@ -46,10 +46,6 @@ lairs: lairs should spawn with multiple choices for item, items can have slightl
 - Singular inventory menu with tabs (should be an option to toggle on to consolidate belt/sack/pouch into one menu)
 - directional casting: click to target a spot (maybe have a directional option for the macro, or look at the hotbar and if there's a "cast", it tries to directionally cast)
 
-# AI
-
-- enemies not on a path without a target should only move one tile at a time
-
 # Reputation
 
 - get reputation rewards from npcs based on faction standing, including recipes
@@ -112,18 +108,10 @@ take recipe ingredients from bags
 
 each craft tradeskill has an item they need to talk to (anvil, fountain, something) and clicking the npc box for it opens the tradeskill window
 
-# Chat
-
-- option to have timestamps for chat window
-
 # GM Commands
 
 - GM controls to toggle respawn speed, gold gain, etc. 
 - GM command to update content needs to pull new content and re-hash it (no more cache, no more storing it in DB)
-
-# Premium
-
-- material pouch silver purchase (auto move materials from sack to material bag)
 
 # Solokar
 
