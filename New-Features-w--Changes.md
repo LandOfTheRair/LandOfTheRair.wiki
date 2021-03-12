@@ -28,19 +28,13 @@ all "recent" effects should not have their own independent thing, each effect sh
 
 # Items
 
-- weapons/armor should have a limited number of upgrade slots (vendor items = 0, lair items = 2? idk)
-- rune scrolls: will now go in a codex. bound to player, they get a new slot every 5 levels. can hold one scroll per skill in the codex
 - all: pad/gem enhancements should only work if the target item is <= pad item level (a level 65 gem can't go into a level 30 item UNLESS it also increases the item level)
-- bradley: Bradley cons should give HP if less than 50
 - monsters: monsters should drop twigs and ore depending on where they are and what they are
 lairs: lairs should spawn with multiple choices for item, items can have slightly different effects or stats, but should not be randomized. for example, a tonwin sword that gives +2 str and another that gives +2 dex. maybe add a small way to do cosmetics via css to slightly change the sprite visually.
 - monsters: should have potions in sack and use them periodically. ExactHeal should work differently for monsters.
 
 # Quest/World Changes
 
-- No XP gain past map cap (or, gain +1 to signify something is happening)
-- Green NPCs should be able to take damage/die and be on a 5 minute respawn timer
-- offes/deffes/etc should only be able to act on a certain type of item each, instead of allowing them to increase every item. they should also add upgrades to item upgrade slots maybe (?). removing these upgrades would destroy them
 - maps should have one or two rare spawns that can spawn at any normal spawner that appear after a lot of x kills for monsters (track this on map state). Should have unique drops for multiple classes
 
 # Thief Stealth
