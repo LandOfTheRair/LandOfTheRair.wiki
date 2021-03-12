@@ -1,8 +1,4 @@
 
-# Skill Training
-
-- let people spend gold on skill training (highlight skill in green if it has payment on it)
-
 # Attacks
 
 - attacks with multiple elements pick the lowest resistance on the target (not hit multiple times)
