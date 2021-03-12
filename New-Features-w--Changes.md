@@ -15,18 +15,15 @@ all "recent" effects should not have their own independent thing, each effect sh
 
 # Stats
 
-- offense/defense should only add bonuses based on opponents offense/defense to make stacking it to infinity less valuable. it should add only bonuses, and only if you're better than the target. it should cap at +25% offense/defense values (probably)
 - Make all luck rolls have a modifier starting with 10, multiply top and bottom by 10 so it cans be made slightly negative. Also, make sure it's a min of 1 always. 
-- luck should boost crit chance
 - new threat stat that multiplies threat gained
 - Nerf item find by a divisor - every X luck should increase item find by 1. this way +1 luck isnt a linearly good +1 item find
 - big ooc hp/mp regen so downtime is lower
 
 # Items
 
-- all: pad/gem enhancements should only work if the target item is <= pad item level (a level 65 gem can't go into a level 30 item UNLESS it also increases the item level)
 - monsters: monsters should drop twigs and ore depending on where they are and what they are
-lairs: lairs should spawn with multiple choices for item, items can have slightly different effects or stats, but should not be randomized. for example, a tonwin sword that gives +2 str and another that gives +2 dex. maybe add a small way to do cosmetics via css to slightly change the sprite visually.
+lairs: lairs should spawn with multiple choices for item, items can have slightly different effects or stats, but should not be randomized. for example, a tonwin sword that gives +2 str and another that gives +2 dex. maybe add a small way to do cosmetics via css to slightly change the sprite visually. Maybe have some generic cosmetics like a small shimmer or glow or sparkle to signify different or rarer varieties.
 - monsters: should have potions in sack and use them periodically. ExactHeal should work differently for monsters.
 
 # Quest/World Changes
@@ -43,7 +40,6 @@ lairs: lairs should spawn with multiple choices for item, items can have slightl
 
 - Defeating an open world boss should impact the world somehow (different spawns, safer areas, npc chatter that refers to killers, etc) 
 - Bosses should have a rare spawn that spawns 1% of the time (multi-spawn, stronger stat spawn, different mob, etc). 
-- Bosses have attributes (frustrated, strong, etc) that give them random bonuses at spawn. Can be stats, skills, etc. But not gear. 
 
 # UI
 
