@@ -44,7 +44,7 @@ lairs: lairs should spawn with multiple choices for item, items can have slightl
 # UI
 
 - Singular inventory menu with tabs (should be an option to toggle on to consolidate belt/sack/pouch into one menu)
-- directional casting: click to target a spot
+- directional casting: click to target a spot (maybe have a directional option for the macro, or look at the hotbar and if there's a "cast", it tries to directionally cast)
 
 # AI
 
