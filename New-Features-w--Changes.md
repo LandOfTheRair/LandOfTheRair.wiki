@@ -25,6 +25,7 @@ all "recent" effects should not have their own independent thing, each effect sh
 - new threat stat that multiplies threat gained
 - Nerf item find by a divisor - every X luck should increase item find by 1. this way +1 luck isnt a linearly good +1 item find
 - cap xp gain on a map by either the max level in the game, or something for the map - probably the former
+- big ooc hp/mp regen so downtime is lower
 
 # Items
 
