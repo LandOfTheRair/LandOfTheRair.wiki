@@ -2,7 +2,6 @@
 # Attacks
 
 - attacks with multiple elements pick the lowest resistance on the target (not hit multiple times)
-- When doing/taking damage, track a series of middleware for calculating what to apply of each damage type. Some middleware should be pushed, some shifted (attributes pushed, for example, so they are calculated last). The middleware should transform a hash { [damageType]: number }
 
 # Buffs, Spells
 
@@ -42,7 +41,6 @@ lairs: lairs should spawn with multiple choices for item, items can have slightl
 
 # UI
 
-- Singular inventory menu with tabs (should be an option to toggle on to consolidate belt/sack/pouch into one menu)
 - directional casting: click to target a spot (maybe have a directional option for the macro, or look at the hotbar and if there's a "cast", it tries to directionally cast)
 
 # Reputation
