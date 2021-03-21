@@ -13,7 +13,6 @@ Border colors for various things:
 
 Healer:
 
-- Succor
 - Revive
 - Wellspring
 - PWH
