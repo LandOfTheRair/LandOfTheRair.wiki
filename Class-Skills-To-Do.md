@@ -14,7 +14,6 @@ Border colors for various things:
 Healer:
 
 - Revive
-- Wellspring
 - PWH
 - VitalEssence
 
