@@ -57,7 +57,6 @@ Healer/Oracle (Bard->Oracle):
 - Aid
 - Effective Supporter
 - SecondWind
-- TrueSight
 - Regen
 - Autoheal
 - BarFire
