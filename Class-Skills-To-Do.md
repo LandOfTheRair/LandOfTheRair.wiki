@@ -22,7 +22,6 @@ Healer/Diviner:
 
 - CrushingAffliction (more afflict, or something?)
 - TotemSpecialty
-- NecroticFocus
 - Push
 - HolyAura
 - Dispel
