@@ -42,7 +42,6 @@ Healer/Druid:
 - Snare
 - Improved Snare
 - Daze
-- Stun
 - Irresistible Stun
 - Antidote
 - Poison
