@@ -39,7 +39,6 @@ Healer/Druid:
 - FindFamiliar Light (+int)
 - FindFamiliar Aqua (+wis)
 - FindFamiliar Nature (+dex)
-- Snare
 - Improved Snare
 - Daze
 - Irresistible Stun
