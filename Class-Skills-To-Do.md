@@ -43,7 +43,6 @@ Healer/Druid:
 - Daze
 - Irresistible Stun
 - Antidote
-- Poison
 - Disease
 - Vision
 - Blind
