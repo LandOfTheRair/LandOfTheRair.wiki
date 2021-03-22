@@ -40,7 +40,6 @@ Healer/Druid:
 - FindFamiliar Aqua (+wis)
 - FindFamiliar Nature (+dex)
 - Improved Snare
-- Daze
 - Irresistible Stun
 - Antidote
 - Disease
