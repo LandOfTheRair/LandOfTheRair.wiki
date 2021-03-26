@@ -74,7 +74,6 @@ Mage:
 - EnergyWave
 - EnergyWave Widen
 - Push
-- Conjure Healing
 - Asper
 - Improved Asper
 - MagicBolt
