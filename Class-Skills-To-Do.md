@@ -49,9 +49,7 @@ Healer/Druid:
 
 Healer/Oracle (Bard->Oracle):
 
-- Aid
 - Effective Supporter
-- Regen
 - Autoheal
 - Improved BarNecro
 - PWBN
