@@ -74,7 +74,6 @@ Mage:
 - Push
 - Asper
 - Improved Asper
-- MagicBolt
 - Energetic Bolts
 - Concussive Bolts
 - Teleport
