@@ -230,10 +230,8 @@ Thief/Bard (Ninja -> Bard):
 
 Thief/Rogue:
 
-- Identify
 - Appraise
 - Transmute
-- Eagle Eye
 - Disguise
 - Offhand Finesse
 - Philosophers Stone
@@ -268,7 +266,6 @@ Thief/Assassin:
 - Enhanced Applications
 - Assassinate
 - Shadow Sheath
-- TrueSight
 - Darkness
 - Darkness Widen
 - Shadow Clones
