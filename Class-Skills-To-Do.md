@@ -87,11 +87,7 @@ Mage/Evoker:
 - Mirror Stance (all spells cost 2x mana, deal 50% less damage and hit a random other target in view)
 - Concentration Stance (all debuff spells cost 2x mana, but debuffs last 2x as long)
 - Mindblast Stance (all ST spells hit a 3x3 AoE)
-- Protection
-- Absorption
-- Mitigating Magic
 - Invisibility
-- Haste
 - Totem of Offense (drops a totem that buffs aoe for offense/accuracy - one rune at a time, stationary, can be killed)
 - Totem of Defense (drops a totem that buffs aoe for defense/mitigation - one rune at a time, stationary, can be killed)
 
