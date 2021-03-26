@@ -55,9 +55,6 @@ Healer/Oracle (Bard->Oracle):
 - SecondWind
 - Regen
 - Autoheal
-- BarFire
-- BarFrost
-- BarNecro
 - Improved BarNecro
 - PWBN
 - PWBFr
@@ -74,7 +71,6 @@ None?
 
 Mage:
 
-- Identify
 - EnergyWave
 - EnergyWave Widen
 - Push
@@ -88,12 +84,8 @@ Mage:
 - Expanded Memory
 - Mass Teleport
 - Wand Specialty
-- TrueSight
-- BarWater (rename to Water Breathing)
 - Darkness
 - DarkVision
-- BarFire
-- BarFrost
 - Magic Mirror (chance to reflect spells back - new stat, magicReflectChance)
 
 Mage/Evoker:
