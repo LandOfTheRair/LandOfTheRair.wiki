@@ -97,8 +97,6 @@ Mage/Evoker:
 
 Mage/Elementalist:
 
-- Hail
-- Combust
 - IceMist
 - FireMist
 - FrostedTouch
