@@ -52,7 +52,6 @@ Healer/Oracle (Bard->Oracle):
 
 - Aid
 - Effective Supporter
-- SecondWind
 - Regen
 - Autoheal
 - Improved BarNecro
