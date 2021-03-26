@@ -41,7 +41,6 @@ Healer/Druid:
 - Improved Snare
 - Irresistible Stun
 - Antidote
-- Disease
 - Vision
 - Blind
 - Debiliating Disease
