@@ -14,7 +14,7 @@ Border colors for various things:
 Healer:
 
 - Revive
-- PWH
+- PWH (add new "target party" option)
 - VitalEssence
 
 Healer/Diviner:
@@ -97,7 +97,6 @@ Mage/Elementalist:
 - FireMist
 - FrostedTouch
 - Frostspikes
-- Thermal Barrier
 - Friendly Fire
 - IceMist Widen
 - Forged Fire
