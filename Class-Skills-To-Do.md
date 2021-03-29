@@ -13,7 +13,6 @@ Border colors for various things:
 
 Healer:
 
-- PWH (add new "target party" option)
 - VitalEssence
 
 Healer/Diviner:
