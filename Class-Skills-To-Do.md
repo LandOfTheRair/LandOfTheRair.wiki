@@ -49,9 +49,6 @@ Healer/Oracle (Bard->Oracle):
 
 - Effective Supporter
 - Autoheal
-- PWBN
-- PWBFr
-- PWBFi
 - CrownOfTheSun - +str,+dex,+fire damage resist (cancels moon cloak)
 - CloakOfTheMoon - +int,+wis,+ice damage resist (cancels sun crown)
 - Astral Cycle (unlocks sun/moon buff)
