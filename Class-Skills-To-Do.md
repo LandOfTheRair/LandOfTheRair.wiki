@@ -49,7 +49,6 @@ Healer/Oracle (Bard->Oracle):
 
 - Effective Supporter
 - Autoheal
-- Improved BarNecro
 - PWBN
 - PWBFr
 - PWBFi
