@@ -13,7 +13,6 @@ Border colors for various things:
 
 Healer:
 
-- Revive
 - PWH (add new "target party" option)
 - VitalEssence
 
