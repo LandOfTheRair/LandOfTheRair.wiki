@@ -11,10 +11,6 @@ Border colors for various things:
 - spell: heal: #aa0
 - spell: nonelement: #ccc
 
-Healer:
-
-- VitalEssence
-
 Healer/Diviner:
 
 - CrushingAffliction (more afflict, or something?)
