@@ -33,9 +33,6 @@ Healer/Druid:
 - FindFamiliar Nature (+dex)
 - Improved Snare
 - Irresistible Stun
-- Antidote
-- Vision
-- Blind
 - Debiliating Disease
 - Contagious Plague
 - Thorns (poison anyone who attacks in melee)
