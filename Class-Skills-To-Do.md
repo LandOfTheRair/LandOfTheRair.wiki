@@ -15,7 +15,6 @@ Healer/Diviner:
 
 - CrushingAffliction (more afflict, or something?)
 - TotemSpecialty
-- Push
 - HolyAura
 - Dispel
 - Light
@@ -59,7 +58,6 @@ Mage:
 
 - EnergyWave
 - EnergyWave Widen
-- Push
 - Asper
 - Improved Asper
 - Energetic Bolts
