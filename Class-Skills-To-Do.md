@@ -16,7 +16,6 @@ Healer/Diviner:
 - CrushingAffliction (more afflict, or something?)
 - TotemSpecialty
 - HolyAura
-- Dispel
 - Light
 - HolyAffliction
 - HolyFire (add blind as a possible effect)
