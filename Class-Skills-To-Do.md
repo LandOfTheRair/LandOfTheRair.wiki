@@ -110,9 +110,9 @@ Mage/Battlemage:
 - Glacier Stance
 - Improved Volcano Stance
 - Improved Glacier Stance
-- Imbue Flame
-- Imbue Frost
-- Imbue Energy
+- Imbue Flame (add new stat for bonusFrostDamage, etc)
+- Imbue Frost (add new stat for bonusFrostDamage, etc)
+- Imbue Energy (add new stat for bonusFrostDamage, etc)
 - Conjure Blade (conjure a weapon to fight with, can dual wield, scales)
 - Magic Hammer (convert all energy damage to melee damage)
 - Conjure Shield (conjure a shield to fight with)
