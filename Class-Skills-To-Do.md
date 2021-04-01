@@ -16,7 +16,6 @@ Healer/Diviner:
 - CrushingAffliction (more afflict, or something?)
 - TotemSpecialty
 - Light
-- HolyAffliction
 - HolyFire (add blind as a possible effect)
 - Putrid Cloud - drop disease AOE on spot, 3x3, people take damage by walking in (lasts 10 rounds)
 - Augment Flesh - gain flat damage resistance
