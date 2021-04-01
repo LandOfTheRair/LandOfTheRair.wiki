@@ -24,7 +24,7 @@ Healer/Druid:
 
 - NatureSpirit
 - Augury
-- FindFamiliar
+- FindFamiliar (each findfamiliar should be a separate command that calls a parent familiar command, each should have a separate macro/icon)
 - FindFamiliar Light (+int)
 - FindFamiliar Aqua (+wis)
 - FindFamiliar Nature (+dex)
