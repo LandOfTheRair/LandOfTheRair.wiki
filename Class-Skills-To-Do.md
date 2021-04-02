@@ -14,7 +14,6 @@ Border colors for various things:
 Healer/Diviner:
 
 - CrushingAffliction (more afflict, or something?)
-- Light
 - HolyFire (add blind as a possible effect)
 - Putrid Cloud - drop disease AOE on spot, 3x3, people take damage by walking in (lasts 10 rounds)
 - Augment Flesh - gain flat damage resistance
@@ -58,8 +57,6 @@ Mage:
 - Teleport
 - Expanded Memory
 - Mass Teleport
-- Darkness
-- DarkVision
 - Magic Mirror (chance to reflect spells back - new stat, magicReflectChance)
 
 Mage/Evoker:
@@ -234,7 +231,6 @@ Thief/Assassin:
 - Enhanced Applications
 - Assassinate
 - Shadow Sheath
-- Darkness
 - Darkness Widen
 - Shadow Clones
 - Shadow Meld
