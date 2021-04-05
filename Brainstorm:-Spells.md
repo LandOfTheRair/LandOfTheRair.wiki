@@ -1,16 +1,28 @@
 This page lists spells that may or may not get added to the game. The class(es) they're assigned to my vary based on what they do.
 
+- healingfield (drop an aoe on lit tiles [via light], heals for 10 rounds or whatever)
+- putridcloud (drop a poison aoe on 3x3 area, 10 rounds)
+- firestorm (3x3 fire aoe, 10 rounds)
+- icestorm (3x3 fire aoe, 10 rounds)
+- incindiary bomb (3x3 fire aoe, 10 rounds)
+- caltrops (3x3 physical aoe, 10 rounds)
+- blur (+agi, +dodge, or negate X physical hits)
+- rosethorn (retaliate with poison when hit)
+- suncrown (+str/dex/fire resist [cancels moon cloak])
+- mooncloak (+int/wis/necrotic resist [cancels sun crown])
+- sunfury (increases when self casts fire, charges to 100%, when hits, buffs offense, fire, healing)
+- moonrage (increases when self casts necrotic, charges to 100%, when hits, buffs defense, necrotic, healing)
+- augmentflesh (+flat damage resistance)
 - powerstun (stun all enemies)
 - powerpoison (poison all enemies)
 - powerdisease (disease all enemies)
-- powerafflict (afflict all enemes)
+- powerafflict (afflict all enemies)
 - powerpush (push all enemies)
 - powerregen (regen all allies)
 - infusebody (+str/dex/agi)
 - infusemind (+int/wis/wil)
 - panacea [cure all afflictions on target]
 - barstun
-- magicmirror [reflect magic, maybe add a magicreflect stat?]
 - acidsplash [armor damage]
 - telepathy (show monsters out of range, direction indicator and maybe a transparent box?)
 - disarm (debuff for disarmed, item is belted or stored on the debuff until it's over)
@@ -39,6 +51,14 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - mirror image - evade X attacks in a row
 - cover an ally and take X of their damage (buff lasts until warrior cancels it) - traits to boost % of damage covered
 - trapsack - retaliate when stolen from
+- Encore (physical attack that makes song last longer)
+- Echoing Aria (allies in range get thorns)
+- Deadly Dirge (AoE Necrotic damage)
+- Nightmare Serenade (AoE -phys, -mag resist)
+- Sonata of Refuge (AoE +phys, +mag resist)
+- Power Ballad (AoE +STR/INT/WIS)
+- Wistful Fugue (AOE -DEX/-AGI/-WIL)
+- Tranquil Trill (heal allies each tick)
 
 possible class features:
 - consumes - spells that consume other spells on the target to do bonus damage or effects (say, consume a Burning effect to inflict 150% damage)
