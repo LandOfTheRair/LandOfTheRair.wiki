@@ -43,6 +43,9 @@ This page lists possible traits that might appear for a class in the future. Som
 * Chance of sundering armor (-X% AC/defense) on hit [maybe a skill for this]
 * Items that lower penalty of multi skills (boots for monk, gloves for general)
 * + Rage regen based on mpregen (10% or so?)
+* Sunder Defense - rip through armor
+* Main Gauche - +block chance when dual wielding
+* Retaliation - after blocking, increase offense/accuracy for a short time
 
 # Healer
 * Chance of healing someone as they die automatically
