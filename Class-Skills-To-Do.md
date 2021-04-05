@@ -31,17 +31,11 @@ Healer/Druid:
 
 Healer/Oracle (Bard->Oracle):
 
-- Effective Supporter
-- Autoheal
 - CrownOfTheSun - +str,+dex,+fire damage resist (cancels moon cloak)
 - CloakOfTheMoon - +int,+wis,+ice damage resist (cancels sun crown)
 - Astral Cycle (unlocks sun/moon buff)
 - Sun Buff (boosts with fire attacks, when it hits 100%, turns into buff that boosts offense, fire damage, healing)
 - Moon Buff (boosts with necrotic attacks, when it hits 100%, turns into a buff that boosts defense, necrotic damage, healing)
-
-Healer/Ancient:
-
-None?
 
 Mage:
 
