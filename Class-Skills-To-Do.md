@@ -20,14 +20,11 @@ Healer/Diviner:
 
 Healer/Druid:
 
-- NatureSpirit
 - Augury
 - FindFamiliar (each findfamiliar should be a separate command that calls a parent familiar command, each should have a separate macro/icon)
 - FindFamiliar Light (+int)
 - FindFamiliar Aqua (+wis)
 - FindFamiliar Nature (+dex)
-- Improved Snare
-- Irresistible Stun
 - Debiliating Disease
 - Contagious Plague
 - Thorns (poison anyone who attacks in melee)
