@@ -14,7 +14,6 @@ Border colors for various things:
 Healer/Diviner:
 
 - CrushingAffliction (more afflict, or something?)
-- HolyFire (add blind as a possible effect)
 - Putrid Cloud - drop disease AOE on spot, 3x3, people take damage by walking in (lasts 10 rounds)
 - Healing Field (dropped light also drops a healing aoe that you can step in, lasts X rounds)
 - Augment Flesh - gain flat damage resistance
