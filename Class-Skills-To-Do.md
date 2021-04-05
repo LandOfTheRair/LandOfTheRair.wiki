@@ -13,7 +13,6 @@ Border colors for various things:
 
 Healer/Druid:
 
-- Augury
 - FindFamiliar (each findfamiliar should be a separate command that calls a parent familiar command, each should have a separate macro/icon)
 - FindFamiliar Light (+int)
 - FindFamiliar Aqua (+wis)
