@@ -11,10 +11,6 @@ Border colors for various things:
 - spell: heal: #aa0
 - spell: nonelement: #ccc
 
-Healer/Diviner:
-
-- CrushingAffliction (more afflict, or something?)
-
 Healer/Druid:
 
 - Augury
@@ -95,10 +91,6 @@ Warrior/Duelist:
 - Parry Stance
 - Boost
 - Improved Boost
-- Boosted Boost
-- Improved Boosted Boost
-- Main Gauche (+block chance when dual wielding)
-- Sunder Defense (Attacks damage armor)
 
 Warrior/Monk:
 
@@ -137,10 +129,9 @@ Warrior/Paladin:
 - Aegis (+weapon block, fire thorns)
 - Aura of Protection (+Defense, +MP Regen)
 - Aura of Conviction (+Offense, +HP Regen)
-- Mocking Shout (provoke becomes aoe)
+- Mocking Shout (provoke but aoe, like a powerword)
 - Mirror Shield (shields can reflect spells)
 - Deft Healing (auto drink potions when below a threshold)
-- Retaliation (after blocking, increase offense/accuracy for a short time)
 
 Warrior/Ancient:
 
