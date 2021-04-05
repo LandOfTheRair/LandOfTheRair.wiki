@@ -14,9 +14,6 @@ Border colors for various things:
 Healer/Diviner:
 
 - CrushingAffliction (more afflict, or something?)
-- Putrid Cloud - drop disease AOE on spot, 3x3, people take damage by walking in (lasts 10 rounds)
-- Healing Field (dropped light also drops a healing aoe that you can step in, lasts X rounds)
-- Augment Flesh - gain flat damage resistance
 
 Healer/Druid:
 
@@ -27,15 +24,6 @@ Healer/Druid:
 - FindFamiliar Nature (+dex)
 - Debiliating Disease
 - Contagious Plague
-- Thorns (poison anyone who attacks in melee)
-
-Healer/Oracle (Bard->Oracle):
-
-- CrownOfTheSun - +str,+dex,+fire damage resist (cancels moon cloak)
-- CloakOfTheMoon - +int,+wis,+ice damage resist (cancels sun crown)
-- Astral Cycle (unlocks sun/moon buff)
-- Sun Buff (boosts with fire attacks, when it hits 100%, turns into buff that boosts offense, fire damage, healing)
-- Moon Buff (boosts with necrotic attacks, when it hits 100%, turns into a buff that boosts defense, necrotic damage, healing)
 
 Mage:
 
@@ -70,8 +58,6 @@ Mage/Elementalist:
 - Forged Fire
 - FireMist Widen
 - Firethorns
-- FireStorm (aoe fire that lasts 10 rounds)
-- IceStorm (aoe ice that lasts 10 rounds)
 
 Mage/Battlemage:
 
@@ -99,14 +85,6 @@ Mage/Battlemage:
 - Conjure Blade (conjure a weapon to fight with, can dual wield, scales)
 - Magic Hammer (convert all energy damage to melee damage)
 - Conjure Shield (conjure a shield to fight with)
-
-Mage/Ancient: 
-
-None?
-
-Warrior:
-
-None
 
 Warrior/Duelist:
 
@@ -169,21 +147,6 @@ Warrior/Ancient:
 - Supersweep
 - Superstrike
 
-Thief:
-
-None
-
-Thief/Bard (Ninja -> Bard):
-
-- Encore (physical attack that makes song last longer)
-- Echoing Aria (allies in range get thorns)
-- Deadly Dirge (AoE Necrotic damage)
-- Nightmare Serenade (AoE -phys, -mag resist)
-- Sonata of Refuge (AoE +phys, +mag resist)
-- Power Ballad (AoE +STR/INT/WIS)
-- Wistful Fugue (AOE -DEX/-AGI/-WIL)
-- Tranquil Trill (heal allies each tick)
-
 Thief/Rogue:
 
 - Appraise
@@ -200,8 +163,6 @@ Thief/Rogue:
 - Stronger Traps
 - Wider traps
 - Advanced traps
-- Caltrops (AoE phys damage, 10 rounds aoe)
-- Incendiary Bomb (AoE fire damage, 10 rounds aoe)
 
 
 Thief/Assassin:
@@ -226,7 +187,6 @@ Thief/Assassin:
 - Shadow Clones
 - Shadow Meld
 - Chain Kunai (pull + deal damage)
-- Blur (+agi, +dodge) - negate next X physical hits instead maybe?
 
 Thief/Ancient:
 
