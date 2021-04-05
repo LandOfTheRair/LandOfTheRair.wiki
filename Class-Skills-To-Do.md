@@ -31,7 +31,7 @@ Mage:
 - Teleport
 - Expanded Memory
 - Mass Teleport
-- Magic Mirror (chance to reflect spells back - new stat, magicReflectChance)
+- Magic Mirror (chance to reflect spells back - new stat, magicReflectChance - add to saraxa/csaraxa/jigan as rare drops with unique sprites, create new ring that drops, add to the royal shield)
 
 Mage/Evoker:
 - Strength Stance (all spells cost 2x mana but deal ~50% more damage)
