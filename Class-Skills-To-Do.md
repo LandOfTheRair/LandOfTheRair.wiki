@@ -13,10 +13,6 @@ Border colors for various things:
 
 Healer/Druid:
 
-- FindFamiliar (each findfamiliar should be a separate command that calls a parent familiar command, each should have a separate macro/icon)
-- FindFamiliar Light (+int)
-- FindFamiliar Aqua (+wis)
-- FindFamiliar Nature (+dex)
 - Debiliating Disease
 - Contagious Plague
 
@@ -59,11 +55,6 @@ Mage/Battlemage:
 - Bladed Wands
 - Lighten Armor
 - Strong Mind
-- FindFamiliar
-- FindFamiliar Bear
-- FindFamiliar Wolf
-- FindFamiliar Salamander
-- FindFamiliar Chillspider
 - Learned Strikes
 - Magical Reinforcement
 - Rift Slash
