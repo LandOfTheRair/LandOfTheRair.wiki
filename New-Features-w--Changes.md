@@ -7,16 +7,11 @@
 
 all "recent" effects should not have their own independent thing, each effect should also be data driven and able to be changed at runtime
 
-- Trait bonuses are added AFTER the rating.
-- rip channeled spells out of buffs and make them into cast bars
 - add transform spells ("become an avatar of X, +Y stats")
-- AoE attacks should check x/y for monsters instead of looping over all
 
 # Stats
-
-- Make all luck rolls have a modifier starting with 10, multiply top and bottom by 10 so it cans be made slightly negative. Also, make sure it's a min of 1 always. 
+ 
 - new threat stat that multiplies threat gained
-- Nerf item find by a divisor - every X luck should increase item find by 1. this way +1 luck isnt a linearly good +1 item find
 - big ooc hp/mp regen so downtime is lower
 
 # Items
