@@ -13,7 +13,6 @@ Border colors for various things:
 
 Healer/Druid:
 
-- Debiliating Disease
 - Contagious Plague
 
 Mage:
