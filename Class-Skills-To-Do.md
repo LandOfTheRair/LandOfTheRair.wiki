@@ -13,7 +13,6 @@ Border colors for various things:
 
 Mage:
 
-- EnergyWave Widen
 - Asper
 - Improved Asper
 - Energetic Bolts
