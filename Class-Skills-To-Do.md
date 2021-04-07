@@ -58,9 +58,6 @@ Mage/Battlemage:
 - Glacier Stance
 - Improved Volcano Stance
 - Improved Glacier Stance
-- Imbue Flame (add new stat for bonusFrostDamage, etc)
-- Imbue Frost (add new stat for bonusFrostDamage, etc)
-- Imbue Energy (add new stat for bonusFrostDamage, etc)
 - Magic Hammer (convert all energy damage to melee damage)
 
 Warrior/Duelist:
