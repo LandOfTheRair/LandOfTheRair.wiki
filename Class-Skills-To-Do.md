@@ -13,8 +13,6 @@ Border colors for various things:
 
 Mage:
 
-- Asper
-- Improved Asper
 - More Missiles (shoot +2 missiles)
 - Bouncing Missiles (missiles have an X% chance to bounce to a nearby target)
 - Energetic Bolts
@@ -46,6 +44,8 @@ Mage/Elementalist:
 
 Mage/Battlemage:
 
+- Asper
+- Improved Asper
 - Bladed Wands
 - Lighten Armor
 - Strong Mind
