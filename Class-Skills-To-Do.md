@@ -15,10 +15,8 @@ Mage/Elementalist:
 
 - IceMist
 - FireMist
-- Frostspikes
 - IceMist Widen
 - FireMist Widen
-- Firethorns
 - Antipode (fire+ice attack, weakish)
 
 Mage/Battlemage:
