@@ -22,7 +22,6 @@ Mage:
 - Teleport
 - Expanded Memory
 - Mass Teleport
-- Magic Mirror (boost spellReflectChance)
 
 Mage/Evoker:
 - Strength Stance (all spells cost 2x mana but deal ~50% more damage)
