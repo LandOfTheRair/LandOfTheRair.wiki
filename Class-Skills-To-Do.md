@@ -15,7 +15,6 @@ Mage/Evoker:
 - Forceful Stance (all spells cost 2x mana but deal ~50% more damage)
 - Mirror Stance (all ST spells cost 2x mana, deal 50% less damage and hit a random other target in view)
 - Mindblast Stance (all ST spells hit a 3x3 AoE)
-- Invisibility
 
 Mage/Elementalist:
 
