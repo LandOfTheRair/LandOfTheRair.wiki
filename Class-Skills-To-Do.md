@@ -22,7 +22,6 @@ Mage/Elementalist:
 - FireMist
 - FrostedTouch
 - Frostspikes
-- Friendly Fire
 - IceMist Widen
 - Forged Fire
 - FireMist Widen
