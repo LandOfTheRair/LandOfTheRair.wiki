@@ -13,7 +13,6 @@ Border colors for various things:
 
 Mage:
 
-- More Missiles (shoot +2 missiles)
 - Bouncing Missiles (missiles have an X% chance to bounce to a nearby target)
 - Energetic Bolts
 - Concussive Bolts
