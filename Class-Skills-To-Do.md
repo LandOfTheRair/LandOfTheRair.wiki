@@ -17,7 +17,6 @@ Mage/Elementalist:
 - FireMist
 - IceMist Widen
 - FireMist Widen
-- Antipode (fire+ice attack, weakish)
 
 Mage/Battlemage:
 
