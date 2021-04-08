@@ -13,8 +13,7 @@ Border colors for various things:
 
 Mage/Evoker:
 - Forceful Stance (all spells cost 2x mana but deal ~50% more damage)
-- Mirror Stance (all ST spells cost 2x mana, deal 50% less damage and hit a random other target in view)
-- Mindblast Stance (all ST spells hit a 3x3 AoE)
+- Regenerative Stance (all spells cost 0.75x mana, deal 50% damage, mp regen+)
 
 Mage/Elementalist:
 
