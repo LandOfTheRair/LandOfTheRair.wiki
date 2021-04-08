@@ -49,6 +49,9 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - infect - copy debuffs to nearby enemies (cannot apply to players)
 - chainheal - heal effect is a passive buff on the target, and bounces around to party members (not including self) when the user is struck (also healing the user before bouncing). upgrades would increase the number of bounces.
 - mirror image - evade X attacks in a row
+- Concentration Stance (all debuff spells cost 2x mana, but debuffs last 2x as long)
+- Totem of Offense (drops a totem that buffs aoe for offense/accuracy - one rune at a time, stationary, can be killed)
+- Totem of Defense (drops a totem that buffs aoe for defense/mitigation - one rune at a time, stationary, can be killed)
 - cover an ally and take X of their damage (buff lasts until warrior cancels it) - traits to boost % of damage covered
 - trapsack - retaliate when stolen from
 - Encore (physical attack that makes song last longer)
