@@ -15,7 +15,7 @@ Mage:
 
 - Asper
 - Improved Asper
-- More Missiles (shoot +1 missile per rank)
+- More Missiles (shoot +2 missiles)
 - Bouncing Missiles (missiles have an X% chance to bounce to a nearby target)
 - Energetic Bolts
 - Concussive Bolts
