@@ -11,13 +11,6 @@ Border colors for various things:
 - spell: heal: #aa0
 - spell: nonelement: #ccc
 
-Mage/Elementalist:
-
-- IceMist
-- FireMist
-- IceMist Widen
-- FireMist Widen
-
 Mage/Battlemage:
 
 - Asper
