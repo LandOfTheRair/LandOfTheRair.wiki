@@ -49,6 +49,8 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - infect - copy debuffs to nearby enemies (cannot apply to players)
 - chainheal - heal effect is a passive buff on the target, and bounces around to party members (not including self) when the user is struck (also healing the user before bouncing). upgrades would increase the number of bounces.
 - mirror image - evade X attacks in a row
+- Forceful Stance (all spells cost 2x mana but deal ~50% more damage)
+- Regenerative Stance (all spells cost 0.75x mana, deal 50% damage, mp regen+)
 - Mirror Stance (all ST spells cost 2x mana, deal 50% less damage and hit a random other target in view)
 - Mindblast Stance (all ST spells hit a 3x3 AoE)
 - Concentration Stance (all debuff spells cost 2x mana, but debuffs last 2x as long)
