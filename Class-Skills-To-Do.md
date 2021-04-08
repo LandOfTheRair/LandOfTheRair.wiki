@@ -13,9 +13,6 @@ Border colors for various things:
 
 Mage:
 
-- MagicBolt
-- Energetic Bolts
-- Concussive Bolts
 - Teleport
 - Expanded Memory
 - Mass Teleport
