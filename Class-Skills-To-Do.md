@@ -11,12 +11,6 @@ Border colors for various things:
 - spell: heal: #aa0
 - spell: nonelement: #ccc
 
-Mage:
-
-- Teleport
-- Expanded Memory
-- Mass Teleport
-
 Mage/Evoker:
 - Strength Stance (all spells cost 2x mana but deal ~50% more damage)
 - Mirror Stance (all spells cost 2x mana, deal 50% less damage and hit a random other target in view)
