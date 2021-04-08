@@ -11,10 +11,6 @@ Border colors for various things:
 - spell: heal: #aa0
 - spell: nonelement: #ccc
 
-Mage/Evoker:
-- Forceful Stance (all spells cost 2x mana but deal ~50% more damage)
-- Regenerative Stance (all spells cost 0.75x mana, deal 50% damage, mp regen+)
-
 Mage/Elementalist:
 
 - IceMist
