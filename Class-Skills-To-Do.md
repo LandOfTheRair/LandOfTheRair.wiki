@@ -18,7 +18,6 @@ Mage/Battlemage:
 - Bladed Wands
 - Lighten Armor
 - Strong Mind
-- Learned Strikes
 - Magical Reinforcement
 - Rift Slash
 - Drain
