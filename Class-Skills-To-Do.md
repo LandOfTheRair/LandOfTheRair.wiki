@@ -18,7 +18,6 @@ Mage/Battlemage:
 - Strong Mind
 - Magical Reinforcement
 - Rift Slash
-- Drain Slash
 - Volcano Stance
 - Glacier Stance
 - Improved Volcano Stance
