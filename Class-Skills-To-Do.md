@@ -13,14 +13,11 @@ Border colors for various things:
 
 Mage/Battlemage:
 
-- Asper
 - Improved Asper
 - Bladed Wands
 - Strong Mind
 - Magical Reinforcement
 - Rift Slash
-- Drain
-- Lingering Drain
 - Drain Slash
 - Volcano Stance
 - Glacier Stance
