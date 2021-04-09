@@ -16,7 +16,6 @@ Mage/Battlemage:
 - Asper
 - Improved Asper
 - Bladed Wands
-- Lighten Armor
 - Strong Mind
 - Magical Reinforcement
 - Rift Slash
