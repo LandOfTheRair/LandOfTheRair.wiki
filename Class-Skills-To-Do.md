@@ -13,8 +13,6 @@ Border colors for various things:
 
 Mage/Battlemage:
 
-- Improved Asper
-- Bladed Wands
 - Strong Mind
 - Magical Reinforcement
 - Rift Slash
