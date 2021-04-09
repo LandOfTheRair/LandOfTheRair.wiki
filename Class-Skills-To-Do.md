@@ -19,7 +19,6 @@ Mage/Battlemage:
 - Glacier Stance
 - Improved Volcano Stance
 - Improved Glacier Stance
-- Magic Hammer (convert all energy damage to melee damage)
 
 Warrior/Duelist:
 
