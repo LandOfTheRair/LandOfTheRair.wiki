@@ -14,11 +14,8 @@ Border colors for various things:
 Mage/Battlemage:
 
 - Strong Mind
-- Magical Reinforcement
 - Volcano Stance
 - Glacier Stance
-- Improved Volcano Stance
-- Improved Glacier Stance
 
 Warrior/Duelist:
 
