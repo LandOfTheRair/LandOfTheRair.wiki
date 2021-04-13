@@ -11,12 +11,6 @@ Border colors for various things:
 - spell: heal: #aa0
 - spell: nonelement: #ccc
 
-Mage/Battlemage:
-
-- Strong Mind
-- Volcano Stance
-- Glacier Stance
-
 Warrior/Duelist:
 
 - Forceful Strike
