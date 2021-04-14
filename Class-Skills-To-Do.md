@@ -16,7 +16,6 @@ warrior/core - trait to boost weapon damage rolls
 Warrior/Duelist:
 
 - Offhand Finesse
-- Riposte (apply only in parry stance)
 - Boost
 - Improved Boost
 - GlowingWeapon (parry applies to magic attacks)
