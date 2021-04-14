@@ -13,7 +13,6 @@ Border colors for various things:
 
 Warrior/Duelist:
 
-- Offhand Finesse
 - Boost
 - Improved Boost
 - GlowingWeapon (parry applies to magic attacks)
