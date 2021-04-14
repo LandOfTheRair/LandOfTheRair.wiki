@@ -11,6 +11,8 @@ Border colors for various things:
 - spell: heal: #aa0
 - spell: nonelement: #ccc
 
+warrior/core - trait to boost weapon damage rolls
+
 Warrior/Duelist:
 
 - Offhand Finesse
