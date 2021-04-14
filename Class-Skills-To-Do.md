@@ -13,7 +13,6 @@ Border colors for various things:
 
 Warrior/Duelist:
 
-- Forceful Strike
 - Offhand Finesse
 - Riposte (apply only in parry stance)
 - Boost
