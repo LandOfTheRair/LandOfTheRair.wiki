@@ -15,7 +15,6 @@ Warrior/Duelist:
 
 - Boost
 - Improved Boost
-- ViciousAssault (rage stance has a chance of doing extra damage - a cleave, maybe?)
 
 Warrior/Monk:
 
