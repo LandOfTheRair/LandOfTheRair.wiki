@@ -46,6 +46,8 @@ This page lists possible traits that might appear for a class in the future. Som
 * Sunder Defense - rip through armor
 * Main Gauche - +block chance when dual wielding
 * Retaliation - after blocking, increase offense/accuracy for a short time
+* Supersweep (Ancient, hit more targets)
+* Superstrike (Ancient, hit more targets)
 
 # Healer
 * Chance of healing someone as they die automatically
