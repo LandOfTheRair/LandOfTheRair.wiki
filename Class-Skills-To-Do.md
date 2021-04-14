@@ -20,6 +20,7 @@ Warrior/Duelist:
 - Parry Stance
 - Boost
 - Improved Boost
+- GlowingWeapon (parry applies to magic attacks)
 
 Warrior/Monk:
 
