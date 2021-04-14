@@ -19,6 +19,7 @@ Warrior/Duelist:
 - Boost
 - Improved Boost
 - GlowingWeapon (parry applies to magic attacks)
+- ViciousAssault (rage stance has a chance of doing extra damage - a cleave, maybe?)
 
 Warrior/Monk:
 
