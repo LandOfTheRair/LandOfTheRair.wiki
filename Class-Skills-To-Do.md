@@ -16,7 +16,7 @@ Warrior/Duelist:
 - Forceful Strike
 - Rage Stance
 - Offhand Finesse
-- Riposte
+- Riposte (apply only in parry stance)
 - Parry Stance
 - Boost
 - Improved Boost
