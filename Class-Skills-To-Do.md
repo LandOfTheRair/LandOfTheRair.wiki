@@ -52,11 +52,6 @@ Warrior/Paladin:
 - Mirror Shield (shields can reflect spells)
 - Deft Healing (auto drink potions when below a threshold)
 
-Warrior/Ancient:
-
-- Supersweep
-- Superstrike
-
 Thief/Rogue:
 
 - Appraise
