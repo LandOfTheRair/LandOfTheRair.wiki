@@ -11,11 +11,6 @@ Border colors for various things:
 - spell: heal: #aa0
 - spell: nonelement: #ccc
 
-Warrior/Duelist:
-
-- Boost
-- Improved Boost
-
 Warrior/Monk:
 
 - Stunning Fist
