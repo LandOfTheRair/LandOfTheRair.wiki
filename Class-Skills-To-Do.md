@@ -30,12 +30,8 @@ Warrior/Monk:
 
 Warrior/Paladin:
 
-- Silver Skin
-- Holy Protection
-- Sterling Armor
 - Provoke
 - Physical Shielding
-- Shieldbearer
 - Thruststrike
 - Double Thrust
 - Triple Thrust
