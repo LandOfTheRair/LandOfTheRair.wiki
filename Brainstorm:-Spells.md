@@ -66,6 +66,10 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - Power Ballad (AoE +STR/INT/WIS)
 - Wistful Fugue (AOE -DEX/-AGI/-WIL)
 - Tranquil Trill (heal allies each tick)
+- Hallowed Strike (ST, aoe 3x3 on target, fire damage DoT)
+- Aegis (+weapon block, fire thorns)
+- Aura of Protection (+Defense, +MP Regen)
+- Aura of Conviction (+Offense, +HP Regen)
 
 possible class features:
 - consumes - spells that consume other spells on the target to do bonus damage or effects (say, consume a Burning effect to inflict 150% damage)
