@@ -30,7 +30,6 @@ Warrior/Monk:
 
 Warrior/Paladin:
 
-- Provoke
 - Thruststrike
 - Double Thrust
 - Triple Thrust
@@ -39,7 +38,6 @@ Warrior/Paladin:
 - Multitarget
 - Multifocus
 - Improved Multifocus
-- Mocking Shout (provoke but aoe, like a powerword)
 - Mirror Shield (shields can reflect spells)
 - Deft Healing (auto drink potions when below a threshold) - cooldown for 10 sec, -2s per level (down to 2s)
 
