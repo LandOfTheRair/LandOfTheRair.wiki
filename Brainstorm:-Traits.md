@@ -6,6 +6,18 @@ This page lists possible traits that might appear for a class in the future. Som
 * X (33/66/100)% chance of gaining Y MP regen when you kill something
 * Ice has a chance to freeze solid: enemy is stunned when frozen instead of 50% stun
 * Magic Hammer (convert all energy damage to melee damage)
+- firestorm (3x3 fire aoe, 10 rounds)
+- icestorm (3x3 fire aoe, 10 rounds)
+- acidsplash [armor damage]
+- telepathy (show monsters out of range, direction indicator and maybe a transparent box?)
+- lightning ball moving aoe
+- prismatic bolt (low damage, but uses multiple elements per hit, maybe a magic missile upgrade)
+- mirror image - evade X attacks in a row
+- Forceful Stance (all spells cost 2x mana but deal ~50% more damage)
+- Regenerative Stance (all spells cost 0.75x mana, deal 50% damage, mp regen+)
+- Mirror Stance (all ST spells cost 2x mana, deal 50% less damage and hit a random other target in view)
+- Mindblast Stance (all ST spells hit a 3x3 AoE)
+- Concentration Stance (all debuff spells cost 2x mana, but debuffs last 2x as long)
 
 # Thief
 
@@ -24,7 +36,22 @@ This page lists possible traits that might appear for a class in the future. Som
 * Chance of not consuming arrows on shot
 * Hide from 1 tile further away
 * % chance to not use arrows
-* + Hide Regen based on mpregen (10% or so?)
+* +Hide Regen based on mpregen (10% or so?)
+- incendiary bomb (3x3 fire aoe, 10 rounds)
+- caltrops (3x3 physical aoe, 10 rounds)
+- blur (+agi, +dodge, or negate X physical hits)
+- rosethorn (retaliate with poison when hit)
+- ratscout (thief can summon a rat and play/move as it, it's very squishy but has some base stealth) - possibly a similar thing for mages w/ frogs or something. alternatively - you go "out of body" to explore, but if you die you go back to where you started instead of actually dying. you have lower HP in this form. probably a shadow form or something.
+- trapsack - retaliate when stolen from
+- Encore (physical attack that makes song last longer)
+- Echoing Aria (allies in range get thorns)
+- Deadly Dirge (AoE Necrotic damage)
+- Nightmare Serenade (AoE -phys, -mag resist)
+- Sonata of Refuge (AoE +phys, +mag resist)
+- Power Ballad (AoE +STR/INT/WIS)
+- Wistful Fugue (AOE -DEX/-AGI/-WIL)
+- Tranquil Trill (heal allies each tick)
+- Hallowed Strike (ST, aoe 3x3 on target, fire damage DoT)
 
 # Warrior
 
@@ -48,6 +75,23 @@ This page lists possible traits that might appear for a class in the future. Som
 * Retaliation - after blocking, increase offense/accuracy for a short time
 * Supersweep (Ancient, hit more targets)
 * Superstrike (Ancient, hit more targets)
+- disarm (debuff for disarmed, item is belted or stored on the debuff until it's over)
+- retaliation stance (reflect some physical damage, possibly add a physicalreflect stat)
+- restorative stance (channel self healing)
+- cleave stance (or, augment attack stance to cleave)
+- defend <x> (tether yourself to x, while on the same tile, they take less damage [you take some of it]. stepping off means they take same damage again)
+- armorstrike (deal damage to armor)
+- powerstrike (better version of attack)
+- healstrike (heal self on attack, cure some debuffs, hit for maybe 50% and cure 10% of damage dealt. traits to augment debuff cure amt, heal amt, and damage amt)
+- piercestrike (pierce armor)
+- healing aura - constantly drain mp while pulsing heals in an aoe
+- buff steal (steal X buffs from target)
+- buff corrupt (change X buffs into Y debuffs of the same duration)
+- buff purify (change X debuffs into Y buffs of the same duration)
+- cover an ally and take X of their damage (buff lasts until warrior cancels it) - traits to boost % of damage covered
+- Aegis (+weapon block, fire thorns)
+- Aura of Protection (+Defense, +MP Regen)
+- Aura of Conviction (+Offense, +HP Regen)
 
 # Healer
 * Chance of healing someone as they die automatically
@@ -55,6 +99,31 @@ This page lists possible traits that might appear for a class in the future. Som
 * Revive enemies to fight for you
 * Upgrade to revive: cast at people to target them from anywhere on screen
 * Lessen the duration of dots but increase damage
+- healingfield (drop an aoe on lit tiles [via light], heals for 10 rounds or whatever)
+- putridcloud (drop a poison aoe on 3x3 area, 10 rounds)
+- suncrown (+str/dex/fire resist [cancels moon cloak])
+- mooncloak (+int/wis/necrotic resist [cancels sun crown])
+- sunfury (increases when self casts fire, charges to 100%, when hits, buffs offense, fire, healing)
+- moonrage (increases when self casts necrotic, charges to 100%, when hits, buffs defense, necrotic, healing)
+- augmentflesh (+flat damage resistance)
+- powerstun (stun all enemies)
+- powerpoison (poison all enemies)
+- powerdisease (disease all enemies)
+- powerafflict (afflict all enemies)
+- powerpush (push all enemies)
+- powerregen (regen all allies)
+- infusebody (+str/dex/agi)
+- infusemind (+int/wis/wil)
+- panacea [cure all afflictions on target]
+- barstun
+- deplete spell that makes it so you can't be buffed for 10 seconds if it hits (removes some buffs). Adds a 60 sec debuff that prevents depletion again.
+- soul shield (or something - use mp as hp until no mp)
+- charm monster - make them grey and swap their allegiance/etc for the duration of the spell
+- healing aura
+- infect - copy debuffs to nearby enemies (cannot apply to players)
+- chainheal - heal effect is a passive buff on the target, and bounces around to party members (not including self) when the user is struck (also healing the user before bouncing). upgrades would increase the number of bounces.
+- Totem of Offense (drops a totem that buffs aoe for offense/accuracy - one rune at a time, stationary, can be killed)
+- Totem of Defense (drops a totem that buffs aoe for defense/mitigation - one rune at a time, stationary, can be killed)
 
 # New Archetypes:
 
