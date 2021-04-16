@@ -50,7 +50,7 @@ Warrior/Paladin:
 - Aura of Conviction (+Offense, +HP Regen)
 - Mocking Shout (provoke but aoe, like a powerword)
 - Mirror Shield (shields can reflect spells)
-- Deft Healing (auto drink potions when below a threshold)
+- Deft Healing (auto drink potions when below a threshold) - cooldown for 10 sec, -2s per level (down to 2s)
 
 Thief/Rogue:
 
