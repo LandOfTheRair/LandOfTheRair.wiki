@@ -25,8 +25,8 @@ Warrior/Monk:
 - Rapidpunch
 - Improved Rapidpunch
 - Improved Sweep
-- Turtle Stance (+block, +dodge)
-- Tiger Stance (+accuracy, +damage%)
+- Turtle Stance (+block, +dodge, +agi)
+- Tiger Stance (+accuracy, +damage%, +str)
 
 Warrior/Paladin:
 
