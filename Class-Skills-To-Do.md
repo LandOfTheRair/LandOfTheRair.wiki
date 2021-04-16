@@ -31,7 +31,6 @@ Warrior/Monk:
 Warrior/Paladin:
 
 - Provoke
-- Physical Shielding
 - Thruststrike
 - Double Thrust
 - Triple Thrust
