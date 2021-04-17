@@ -11,12 +11,9 @@ Border colors for various things:
 - spell: heal: #aa0
 - spell: nonelement: #ccc
 
-GENERAL:
-- jumpkick
-- backstab
-
 Warrior/Monk:
 
+- jumpkick
 - Stunning Fist
 - Martial Acuity
 - Martial Agility
@@ -32,12 +29,8 @@ Warrior/Monk:
 - Turtle Stance (+block, +dodge, +agi)
 - Tiger Stance (+accuracy, +damage%, +str)
 
-Warrior/Paladin:
-
-- Multistrike
-- Multitarget
-- Multifocus
-- Improved Multifocus
+Thief/Thief:
+- backstab
 
 Thief/Rogue:
 
