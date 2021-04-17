@@ -4,7 +4,6 @@ This page lists possible traits that might appear for a class in the future. Som
 
 * Chance of going invisible when attacking
 * X (33/66/100)% chance of gaining Y MP regen when you kill something
-* Ice has a chance to freeze solid: enemy is stunned when frozen instead of 50% stun
 * Magic Hammer (convert all energy damage to melee damage)
 - firestorm (3x3 fire aoe, 10 rounds)
 - icestorm (3x3 fire aoe, 10 rounds)
