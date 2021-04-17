@@ -20,7 +20,6 @@ Warrior/Monk:
 - Stunning Fist (rarely consumes rage to stun the target)
 - Mirrored Enchantments
 - Shield
-- Unarmored Savant
 
 Thief/Thief:
 - backstab
