@@ -17,8 +17,6 @@ Warrior/Monk:
 - Mirrored Enchantments
 - Shield
 - Unarmored Savant
-- Rapidpunch
-- Improved Rapidpunch
 
 Thief/Thief:
 - backstab
