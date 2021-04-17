@@ -39,7 +39,6 @@ Warrior/Paladin:
 - Multifocus
 - Improved Multifocus
 - Mirror Shield (shields can reflect spells)
-- Deft Healing (auto drink potions when below a threshold) - cooldown for 10 sec, -2s per level (down to 2s)
 
 Thief/Rogue:
 
