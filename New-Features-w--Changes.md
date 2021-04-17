@@ -1,8 +1,4 @@
 
-# Attacks
-
-- attacks with multiple elements pick the lowest resistance on the target (not hit multiple times)
-
 # Buffs, Spells
 
 all "recent" effects should not have their own independent thing, each effect should also be data driven and able to be changed at runtime
