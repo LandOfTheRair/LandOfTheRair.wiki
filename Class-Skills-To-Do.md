@@ -11,6 +11,10 @@ Border colors for various things:
 - spell: heal: #aa0
 - spell: nonelement: #ccc
 
+Warrior/all:
+
+Enhancing rage
+
 Warrior/Monk:
 
 - Stunning Fist (rarely consumes rage to stun the target)
