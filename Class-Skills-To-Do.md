@@ -24,8 +24,6 @@ Warrior/Monk:
 - Rapidpunch
 - Improved Rapidpunch
 - Improved Sweep
-- Turtle Stance (+block, +dodge, +agi)
-- Tiger Stance (+accuracy, +damage%, +str)
 
 Thief/Thief:
 - backstab
