@@ -38,7 +38,6 @@ Warrior/Paladin:
 - Multitarget
 - Multifocus
 - Improved Multifocus
-- Mirror Shield (shields can reflect spells)
 
 Thief/Rogue:
 
