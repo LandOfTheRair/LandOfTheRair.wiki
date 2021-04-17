@@ -13,7 +13,7 @@ Border colors for various things:
 
 Warrior/Monk:
 
-- Stunning Fist
+- Stunning Fist (rarely consumes rage to stun the target)
 - Martial Acuity
 - Martial Agility
 - Brass Knuckles
