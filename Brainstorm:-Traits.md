@@ -92,6 +92,8 @@ This page lists possible traits that might appear for a class in the future. Som
 - Aegis (+weapon block, fire thorns)
 - Aura of Protection (+Defense, +MP Regen)
 - Aura of Conviction (+Offense, +HP Regen)
+- Deft Healing (auto drink potions when below a threshold) - cooldown for 10 sec, -2s per level (down to 2s)
+
 
 # Healer
 * Chance of healing someone as they die automatically
