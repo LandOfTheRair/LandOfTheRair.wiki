@@ -14,13 +14,11 @@ Border colors for various things:
 Warrior/Monk:
 
 - Stunning Fist (rarely consumes rage to stun the target)
-- Sweep
 - Mirrored Enchantments
 - Shield
 - Unarmored Savant
 - Rapidpunch
 - Improved Rapidpunch
-- Improved Sweep
 
 Thief/Thief:
 - backstab
