@@ -17,7 +17,6 @@ consuming rage
 
 Warrior/Monk:
 
-- Stunning Fist (rarely consumes rage to stun the target)
 - Shield
 
 Thief/Thief:
