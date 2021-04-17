@@ -18,7 +18,6 @@ consuming rage
 Warrior/Monk:
 
 - Stunning Fist (rarely consumes rage to stun the target)
-- Mirrored Enchantments
 - Shield
 
 Thief/Thief:
