@@ -11,11 +11,6 @@ Border colors for various things:
 - spell: heal: #aa0
 - spell: nonelement: #ccc
 
-Warrior/all:
-
-- consuming rage
-- add traits to each tree for weapon specialties that align with the tree. all other specs should go in the general list. should boost each skill by 1, and cap out at +1 pt
-
 Thief/Thief:
 - backstab
 
