@@ -129,7 +129,7 @@ This page lists possible traits that might appear for a class in the future. Som
 - Totem of Offense (drops a totem that buffs aoe for offense/accuracy - one rune at a time, stationary, can be killed)
 - Totem of Defense (drops a totem that buffs aoe for defense/mitigation - one rune at a time, stationary, can be killed)
 
-# New Archetypes:
+# New Archetypes
 
 ## Healer
 The Shaman would use totems, dropped on the ground. Totems are independent constructs.
@@ -142,3 +142,24 @@ The Shadow Archer would get expanded utility from bows.
 
 ## Mage
 The Evoker is a summoner of sorts, able to call several monsters to its aid. Possibly it could conjure multiple monsters at a time. Doing this would mean moving the traits from Battlemage and making more Battlemage traits.
+
+# Ancient Traits
+
+- Ancient Potions
+- Ancient Armor
+- Ancient Force
+- Ancient Skin
+- Ancient Aura
+- Ancient Defense
+- Ancient Offense
+- Sustained Immunity
+- Ancient Technique
+- Ancient Enhancement
+- Ancient Mitigation
+- Ancient Forge
+- Ancient Necrosis
+- Ancient Blizzard
+- Ancient Energy
+- Ancient Plague
+- Ancient Regeneration
+- Ancient Grip
