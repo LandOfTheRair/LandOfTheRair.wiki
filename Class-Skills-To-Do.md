@@ -34,9 +34,6 @@ Warrior/Monk:
 
 Warrior/Paladin:
 
-- Thruststrike
-- Double Thrust
-- Triple Thrust
 - Blindstrike
 - Multistrike
 - Multitarget
