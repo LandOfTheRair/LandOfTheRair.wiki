@@ -13,12 +13,10 @@ Border colors for various things:
 
 Warrior/Monk:
 
-- jumpkick
 - Stunning Fist
 - Martial Acuity
 - Martial Agility
 - Brass Knuckles
-- Punchkick
 - Sweep
 - Mirrored Enchantments
 - Shield
