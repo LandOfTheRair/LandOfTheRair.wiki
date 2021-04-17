@@ -51,7 +51,8 @@ This page lists possible traits that might appear for a class in the future. Som
 - Power Ballad (AoE +STR/INT/WIS)
 - Wistful Fugue (AOE -DEX/-AGI/-WIL)
 - Tranquil Trill (heal allies each tick)
-- Hallowed Strike (ST, aoe 3x3 on target, fire damage DoT)
+- Potent Applications (ancient; apply lasts longer)
+- Darkness Clones (Ancient; clones are better)
 
 # Warrior
 
@@ -93,6 +94,7 @@ This page lists possible traits that might appear for a class in the future. Som
 - Aura of Protection (+Defense, +MP Regen)
 - Aura of Conviction (+Offense, +HP Regen)
 - Deft Healing (auto drink potions when below a threshold) - cooldown for 10 sec, -2s per level (down to 2s)
+- Hallowed Strike (ST, aoe 3x3 on target, fire damage DoT)
 
 
 # Healer
