@@ -15,10 +15,6 @@ Warrior/all:
 
 consuming rage
 
-Warrior/Monk:
-
-- Shield
-
 Thief/Thief:
 - backstab
 
