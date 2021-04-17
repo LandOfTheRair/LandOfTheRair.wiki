@@ -13,7 +13,7 @@ Border colors for various things:
 
 Warrior/all:
 
-Enhancing rage
+consuming rage
 
 Warrior/Monk:
 
