@@ -14,7 +14,6 @@ Border colors for various things:
 Warrior/Monk:
 
 - Stunning Fist (rarely consumes rage to stun the target)
-- Brass Knuckles
 - Sweep
 - Mirrored Enchantments
 - Shield
