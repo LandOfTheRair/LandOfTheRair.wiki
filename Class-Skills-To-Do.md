@@ -34,7 +34,6 @@ Warrior/Monk:
 
 Warrior/Paladin:
 
-- Blindstrike
 - Multistrike
 - Multitarget
 - Multifocus
