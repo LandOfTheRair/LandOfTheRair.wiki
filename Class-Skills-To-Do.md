@@ -73,11 +73,6 @@ Thief/Assassin:
 - Shadow Meld
 - Chain Kunai (pull + deal damage)
 
-Thief/Ancient:
-
-- Potent Applications
-- Darkness Clones
-
 Ancient/All:
 
 - Ancient Potions
