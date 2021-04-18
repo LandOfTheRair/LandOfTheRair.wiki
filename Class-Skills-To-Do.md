@@ -11,6 +11,18 @@ Border colors for various things:
 - spell: heal: #aa0
 - spell: nonelement: #ccc
 
+order:
+
+- appraise
+- transmute
+- phil stone
+- multishot
+- trupleshot
+- apply
+- venom/etc
+- poison/etc
+- kunai
+
 Thief/Thief:
 - backstab
 
@@ -49,7 +61,6 @@ Thief/Assassin:
 - Enhanced Applications
 - Assassinate
 - Shadow Sheath
-- Darkness Widen
 - Shadow Clones
 - Shadow Meld
 - Chain Kunai (pull + deal damage)
