@@ -24,9 +24,6 @@ order:
 - poison/etc
 - kunai
 
-Thief/Thief:
-- backstab
-
 Thief/Rogue:
 
 - Appraise
@@ -50,7 +47,6 @@ Thief/Assassin:
 - Multishot
 - Triple Shot
 - Apply
-- Better Backstab
 - Shadow Daggers
 - Venom
 - Degenerative Venom
