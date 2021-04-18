@@ -59,7 +59,7 @@ Thief/Assassin:
 - Debilitate
 - Recuperating Debilitation
 - Enhanced Applications
-- Assassinate
+- Assassinate (big backstab - if it succeeds you go hidden again, if it fails you are revealed for 15 seconds)
 - Shadow Sheath
 - Shadow Clones
 - Shadow Meld
