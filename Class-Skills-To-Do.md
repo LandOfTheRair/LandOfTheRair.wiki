@@ -13,6 +13,7 @@ Border colors for various things:
 
 order:
 
+- lockpick spec
 - appraise
 - transmute
 - phil stone
