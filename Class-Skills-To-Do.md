@@ -33,7 +33,6 @@ Thief/Rogue:
 - Transmute
 - Disguise
 - Philosophers Stone
-- Vortex
 - Lockpick Specialty
 - Set
 - Thrown Traps
