@@ -58,5 +58,4 @@ Thief/Assassin:
 - Assassinate (big backstab - if it succeeds you go hidden again, if it fails you are revealed for 15 seconds)
 - Shadow Sheath
 - Shadow Clones
-- Shadow Meld
 - Chain Kunai (pull + deal damage)
