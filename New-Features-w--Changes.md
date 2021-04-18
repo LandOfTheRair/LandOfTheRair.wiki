@@ -7,7 +7,6 @@ all "recent" effects should not have their own independent thing, each effect sh
 
 # Stats
  
-- new threat stat that multiplies threat gained
 - big ooc hp/mp regen so downtime is lower
 
 # Items
