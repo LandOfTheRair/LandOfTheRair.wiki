@@ -126,3 +126,4 @@ each craft tradeskill has an item they need to talk to (anvil, fountain, somethi
 # Mod Tools
 
 - boot server to specific character/map for quick testing
+- modpack export should be a yml or json file that inlines all of the maps, items, npcs, etc as well as the mod metadata. for this to work, the game will need to load all of the content from a single point and all services that reference content should reference these loaded assets instead.
