@@ -38,6 +38,7 @@ Thief/Rogue:
 - Stronger Traps
 - Wider traps
 - Advanced traps
+- Gentle Step (doesn't trigger traps)
 
 
 Thief/Assassin:
