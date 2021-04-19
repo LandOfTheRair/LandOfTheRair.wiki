@@ -31,9 +31,7 @@ Thief/Rogue:
 - Disguise
 - Philosophers Stone
 - Lockpick Specialty
-- Set
 - Thrown Traps
-- Disarm
 - Reusable Traps
 - Stronger Traps
 - Wider traps
