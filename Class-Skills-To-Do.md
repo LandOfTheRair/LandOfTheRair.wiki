@@ -39,7 +39,7 @@ Thief/Rogue:
 - Wider traps
 - Advanced traps
 - Gentle Step (doesn't trigger traps)
-
+- Disarming Step (auto disarm traps stepped on)
 
 Thief/Assassin:
 
