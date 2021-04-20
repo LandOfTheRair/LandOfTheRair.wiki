@@ -22,10 +22,13 @@ order:
 - poison/etc
 - kunai
 
+Thief/Thief:
+
+- Disguise
+
 Thief/Rogue:
 
 - Transmute
-- Disguise
 - Philosophers Stone
 
 Thief/Assassin:
