@@ -11,23 +11,12 @@ Border colors for various things:
 - spell: heal: #aa0
 - spell: nonelement: #ccc
 
-order:
-
-- transmute
-- phil stone
-- multishot
-- trupleshot
-- apply
-- venom/etc
-- poison/etc
-- kunai
+Thief/Thief:
+- Chain Kunai (pull + deal damage)
 
 Thief/Assassin:
 
 - Shadow Swap
-- Shadow Ranger
-- Multishot
-- Triple Shot
 - Apply
 - Shadow Daggers
 - Venom
@@ -40,6 +29,9 @@ Thief/Assassin:
 - Assassinate (big backstab - if it succeeds you go hidden again, if it fails you are revealed for 15 seconds)
 - Shadow Sheath
 - Shadow Clones
-- Chain Kunai (pull + deal damage)
 
-bard - "shadowsong" - take some song buffs
+Thief/Bard (Shadowsong):
+- Shadow Ranger
+- Multishot
+- Triple Shot
+- songs?
