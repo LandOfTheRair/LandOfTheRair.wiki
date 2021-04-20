@@ -31,7 +31,6 @@ Thief/Rogue:
 - Disguise
 - Philosophers Stone
 - Lockpick Specialty
-- Disarming Step (auto disarm traps stepped on)
 
 Thief/Assassin:
 
