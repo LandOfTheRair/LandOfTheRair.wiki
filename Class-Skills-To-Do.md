@@ -22,10 +22,6 @@ order:
 - poison/etc
 - kunai
 
-Thief/Thief:
-
-- Disguise
-
 Thief/Assassin:
 
 - Shadow Swap
