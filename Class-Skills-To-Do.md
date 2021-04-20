@@ -11,9 +11,6 @@ Border colors for various things:
 - spell: heal: #aa0
 - spell: nonelement: #ccc
 
-Thief/Thief:
-- Chain Kunai (pull + deal damage)
-
 Thief/Assassin:
 
 - Shadow Swap
