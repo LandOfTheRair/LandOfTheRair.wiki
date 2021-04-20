@@ -26,7 +26,6 @@ order:
 
 Thief/Rogue:
 
-- Appraise
 - Transmute
 - Disguise
 - Philosophers Stone
