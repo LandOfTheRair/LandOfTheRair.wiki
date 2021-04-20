@@ -31,7 +31,6 @@ Thief/Rogue:
 - Disguise
 - Philosophers Stone
 - Lockpick Specialty
-- Gentle Step (doesn't trigger traps)
 - Disarming Step (auto disarm traps stepped on)
 
 Thief/Assassin:
@@ -53,3 +52,5 @@ Thief/Assassin:
 - Shadow Sheath
 - Shadow Clones
 - Chain Kunai (pull + deal damage)
+
+bard - "shadowsong" - take some song buffs
