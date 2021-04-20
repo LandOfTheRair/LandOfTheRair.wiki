@@ -26,11 +26,6 @@ Thief/Thief:
 
 - Disguise
 
-Thief/Rogue:
-
-- Transmute
-- Philosophers Stone
-
 Thief/Assassin:
 
 - Shadow Swap
