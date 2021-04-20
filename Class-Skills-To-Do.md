@@ -30,7 +30,6 @@ Thief/Rogue:
 - Transmute
 - Disguise
 - Philosophers Stone
-- Lockpick Specialty
 
 Thief/Assassin:
 
