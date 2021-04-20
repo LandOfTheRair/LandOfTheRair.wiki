@@ -34,4 +34,4 @@ Thief/Bard (Shadowsong):
 - Shadow Ranger
 - Multishot
 - Triple Shot
-- songs?
+- songs? cancel hide - singing gives away position
