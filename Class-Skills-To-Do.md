@@ -21,7 +21,7 @@ Thief/Assassin:
 - Corrosive Poison
 - Debilitate
 - Recuperating Debilitation
-- Assassinate (big backstab - if it succeeds you go hidden again, if it fails you are revealed for 15 seconds)
+- Assassinate (big backstab - if it succeeds you go hidden again, if it fails you are revealed for 15 seconds and lose all stealth)
 - Shadow Sheath
 - Shadow Clones
 
