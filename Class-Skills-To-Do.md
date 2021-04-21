@@ -15,9 +15,7 @@ Thief/Assassin:
 
 - Shadow Swap
 - Shadow Daggers
-- Venom
 - Degenerative Venom
-- Poison
 - Corrosive Poison
 - Debilitate
 - Recuperating Debilitation
