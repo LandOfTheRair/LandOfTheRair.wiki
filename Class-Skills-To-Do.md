@@ -16,7 +16,6 @@ blurred vision
 Thief/Assassin:
 
 - Shadow Swap
-- Apply
 - Shadow Daggers
 - Venom
 - Degenerative Venom
@@ -24,7 +23,6 @@ Thief/Assassin:
 - Corrosive Poison
 - Debilitate
 - Recuperating Debilitation
-- Enhanced Applications
 - Assassinate (big backstab - if it succeeds you go hidden again, if it fails you are revealed for 15 seconds)
 - Shadow Sheath
 - Shadow Clones
