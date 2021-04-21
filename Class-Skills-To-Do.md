@@ -11,8 +11,6 @@ Border colors for various things:
 - spell: heal: #aa0
 - spell: nonelement: #ccc
 
-blurred vision
-
 Thief/Assassin:
 
 - Shadow Swap
