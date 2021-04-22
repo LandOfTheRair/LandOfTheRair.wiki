@@ -13,7 +13,6 @@ Border colors for various things:
 
 Thief/Assassin:
 
-- Assassinate (big backstab - if it succeeds you go hidden again, if it fails you are revealed for 15 seconds and lose all stealth)
 - Shadow Clones
 
 Thief/Bard (Shadowsong):
