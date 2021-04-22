@@ -12,7 +12,6 @@ Border colors for various things:
 - spell: nonelement: #ccc
 
 Thief/Bard (Shadowsong):
-- Shadow Ranger
 - Multishot
 - Triple Shot
 - lucky shot - 5x5% chance to not use ammo
