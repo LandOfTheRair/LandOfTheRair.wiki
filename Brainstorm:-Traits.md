@@ -42,14 +42,6 @@ This page lists possible traits that might appear for a class in the future. Som
 - rosethorn (retaliate with poison when hit)
 - ratscout (thief can summon a rat and play/move as it, it's very squishy but has some base stealth) - possibly a similar thing for mages w/ frogs or something. alternatively - you go "out of body" to explore, but if you die you go back to where you started instead of actually dying. you have lower HP in this form. probably a shadow form or something.
 - trapsack - retaliate when stolen from
-- Encore (physical attack that makes song last longer)
-- Echoing Aria (allies in range get thorns)
-- Deadly Dirge (AoE Necrotic damage)
-- Nightmare Serenade (AoE -phys, -mag resist)
-- Sonata of Refuge (AoE +phys, +mag resist)
-- Power Ballad (AoE +STR/INT/WIS)
-- Wistful Fugue (AOE -DEX/-AGI/-WIL)
-- Tranquil Trill (heal allies each tick)
 - Potent Applications (ancient; apply lasts longer)
 - Darkness Clones (Ancient; clones are better)
 
