@@ -11,10 +11,6 @@ Border colors for various things:
 - spell: heal: #aa0
 - spell: nonelement: #ccc
 
-Thief/Assassin:
-
-- Shadow Clones
-
 Thief/Bard (Shadowsong):
 - Shadow Ranger
 - Multishot
