@@ -1,18 +1,11 @@
 
-# Buffs, Spells
-
-all "recent" effects should not have their own independent thing, each effect should also be data driven and able to be changed at runtime
+# Spells
 
 - add transform spells ("become an avatar of X, +Y stats")
-
-# Stats
- 
-- big ooc hp/mp regen so downtime is lower
 
 # Items
 
 lairs: lairs should spawn with multiple choices for item, items can have slightly different effects or stats, but should not be randomized. for example, a tonwin sword that gives +2 str and another that gives +2 dex. maybe add a small way to do cosmetics via css to slightly change the sprite visually. Maybe have some generic cosmetics like a small shimmer or glow or sparkle to signify different or rarer varieties.
-- monsters: should have potions in sack and use them periodically. ExactHeal should work differently for monsters.
 
 # Quest/World Changes
 
