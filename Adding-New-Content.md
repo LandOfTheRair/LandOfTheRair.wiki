@@ -35,6 +35,10 @@ In general, gems that give encrust stats follow this pattern:
 * con/cha/luk (earring)
 * attack effect (weapon)
 
+## Cosmetics
+
+Check out [this plunk](http://plnkr.co/plunk/XyASQBmlHkVmhJFukWtQ) for a sample of the cosmetics that are in game or were going to be, and feel free to use it as a playground to develop new cosmetics.
+
 # NPCs
 [Check the Content repo](https://github.com/LandOfTheRair/Content). TBD: use the modding toolkit.
 
