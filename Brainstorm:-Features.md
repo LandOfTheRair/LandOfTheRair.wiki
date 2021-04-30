@@ -32,7 +32,6 @@ Mod kit should support generating a big YML file that contains all of the data f
 These ideas are 100% happening, but haven't been fully formulated yet:
 - Set Bonuses - items that work well in a set give a further bonus - sets should be restricted to at most 3 pieces so they don't ruin the horizontal progression of the game - possibly a jewelry, held item (weapon/shield), and armor item. this would let you mix and match sets for a good combo. also, sets could possibly drop in multiple pieces (so, an armor could drop, a boots could drop, gloves could drop - but only one of them would be needed for the set). set bonuses would be any 3 items, but more might exist in the set. There should be a new "set bonuses" yml file that contains all sets in the game, and the bonuses, for easy lookup. There isn't really a reason to attach them to the items themselves. The new yml file should have a reversed lookup though so when adding items up, it can be easily deduced what sets have how many pieces.
 - items that gain xp and have static growth. they can be raised at a trinket npc. also, this is the trinket slot, and will be unique to trinkets.
-- overlay while hidden that shows what enemies can see you and which ones cannot. maybe a little eye symbol rendered on the map?
 - holiday events: Valentine's, St Patrick's, Easter, 4th of July, Halloween, Christmas, November, back to school, new years, all items should expire after 30 days, and all events should last 30 days. possible ideas:
    - each event could have a specific map that opens up during the season
    - holiday quests should be name+year so they reset every year
@@ -51,7 +50,6 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 
 - pity timer: choose an item, and in X kills (their drop rate x2 probably) you will get one. pity timer needs to be reset at the npc. pity timer should cost item value * 100?
 - anti-script measures: for each spawner, after 2 hours 1.5 respawn +25% damage with random lair chance. After 3 2x respawn 50% damage boost. After 4 hours instant respawn 100% damage boost. 5 hours 250% damage boost double lair random chance. 6 hours 500% damage boost with double lair spawn at once chance.
-- runewriting interface where you can stockpile scrolls and ink and supply blood to get scrolls (and also, weapon/scroll -> imbue)
 - more bag space in the form of "tabs" (the current silver implementation would change to a new tab). there would be pages of sack space instead of the one page. pages would still be 25. there would be quests to unlock or upgrade bag space.
 - a tablet interface
 - shouts for certain events like in pso2 (dying, dead, need healing, etc)
@@ -61,7 +59,6 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - item locks. you should be able to use a command to lock or unlock an item. if it's locked, people cannot enchant it, forge it, or alchemize (or any trade skill) without it being unlocked (unless they own the item). it should be prevented from going into the container by Container#canAddToContainer (only for trade skill containers), instead of requiring lock checks on all of the related functions.
 - lockpickable treasure chests in dungeons 
 - scalable items (scale their stats with you)
-- items that can absorb damage as durability (in part or in whole) which cease working when broken
 - Some form of offline progress, crafting, etc.
 - Achievements (like getting level X in a class, killing X boss, etc). Possibly, an account option to announce to discord.
 - A global player viewer (and also leaderboards, see below) (and also instanced dungeon leaderboards) that would let you view lockers, loadout (belt, pouch, sack, equipment) as well as vital stats about the character. Logging in could let you do things like move gear around lockers, etc? Possibly incorporate dungeon leaderboards in here. You should also be able to see the trade skill containers and their values for each char (ore, dust, etc). Could show market board items, offer market board search too.
@@ -75,9 +72,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - An actual face (probably something silly like googly eyes) that shows different faces when poisoned, dead, alive, etc
 - LFG to get people in parties easier
 - diminishing returns for instanced dungeons
-- monsters gain XP on player kills and can level up with enough XP
 - character loadout manager for quick swapping equipment sets
-- allow green npcs to die, and town raids to kill green npcs
 - weather, allow weather changes. in certain areas, weather constantly casts spells on its tile. convert maze darkness to this!
 - add your own music (similar to debug spritesheets)
 - make sure lair npcs spawn with the same config every time (persist the config to the db when saving their spawner)
@@ -91,10 +86,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
   - purchase more max teleports per character?
   - RNG box that might contain temp alchemist, trade skill, etc (buy a key to open it)
   - Regen Rock, buy for 100s or find randomly in the world
-  - buy 100RP for all characters
-  - buy a compass which allows you to see your current x,y and the last x,y(s) you died at
-- guild halls - Guilds could get their own instanced guild hall (which would requireGuild instead of requireParty on entrance). Buildings? Building levels? Crafters? Upgradeable? Possibly, guilds are account-wide instead of character-specific. It should be planned that there be multiple guild halls and a guild can choose one. Guilds have a bank that can hold gold, and they can spend gold to recruit merchants of varying types and qualities (for example, a basic potion vendor might cost 5000 gold + 100 / wk, but a better potion vendor would cost 50000 and 5000 / wk). Perhaps that can also pay to "excavate" more space in a guild hall, unlocking more space to place more merchants or trainers. Perhaps merchants just cost a lot to recruit, and you can buy upgrades for them? There could also be a tavern keep or some such that sells an undispellable 24h guild buff (one can only be active at a time, but there would be many, such as +10% XP, +10% AXP, +10% skill gain, etc). there should also be a guild manager npc here. allow people to pay for custom guild halls (if desired, otherwise they get default instance) and custom NPCs (20$ / npc, cost of hall depends on size). players could create custom npcs with custom shops, and have a custom guild currency that could only be used at their guild shop, which guild leaders could give out. guild leader can customize an in-game banner using limited html or whatever to let players view info about their guild at some kind of guild board or something? also, maybe to prevent issues with channel groups being limited to 50 channels, each guild gets its own category in discord + a couple of channels (will be annoying to mute each time a new guild is founded, though)
-- manually arrange sack, belt, pouch option (would require server intervention and autoFix to not be running)
+- guild halls - Guilds could get their own instanced guild hall (which would requireGuild instead of requireParty on entrance). Buildings? Building levels? Crafters? Upgradeable? Possibly, guilds are account-wide instead of character-specific. It should be planned that there be multiple guild halls and a guild can choose one. Guilds have a bank that can hold gold, and they can spend gold to recruit merchants of varying types and qualities (for example, a basic potion vendor might cost 5000 gold + 100 / wk, but a better potion vendor would cost 50000 and 5000 / wk). Perhaps that can also pay to "excavate" more space in a guild hall, unlocking more space to place more merchants or trainers. Perhaps merchants just cost a lot to recruit, and you can buy upgrades for them? There could also be a tavern keep or some such that sells an undispellable 24h guild buff (one can only be active at a time, but there would be many, such as +10% XP, +10% AXP, +10% skill gain, etc). there should also be a guild manager npc here. allow people to pay for custom guild halls (if desired, otherwise they get default instance) and custom NPCs (20$ / npc, cost of hall depends on size). players could create custom npcs with custom shops, and have a custom guild currency that could only be used at their guild shop, which guild leaders could give out. guild leader can customize an in-game banner using limited html or whatever to let players view info about their guild at some kind of guild board or something? also, maybe to prevent issues with channel groups being limited to 50 channels, each guild gets its own category in discord + a couple of channels (will be annoying to mute each time a new guild is founded, though). more: https://github.com/LandOfTheRair/landoftherair-old/issues/915
 
 ## Future Holiday Ideas
 
