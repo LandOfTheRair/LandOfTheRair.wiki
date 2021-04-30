@@ -11,20 +11,10 @@ lairs: lairs should spawn with multiple choices for item, items can have slightl
 
 - maps should have one or two rare spawns that can spawn at any normal spawner that appear after a lot of x kills for monsters (track this on map state). Should have unique drops for multiple classes
 
-# Thief Stealth
-
-- some skills can boost stealth to stay hidden longer
-- some skills can lower stealth so you can combo to do damage, then regen
-- some skills can consume stealth to do more damage
-
 # Open World Bosses
 
 - Defeating an open world boss should impact the world somehow (different spawns, safer areas, npc chatter that refers to killers, etc) 
 - Bosses should have a rare spawn that spawns 1% of the time (multi-spawn, stronger stat spawn, different mob, etc). 
-
-# UI
-
-- directional casting: click to target a spot (maybe have a directional option for the macro, or look at the hotbar and if there's a "cast", it tries to directionally cast)
 
 # Reputation
 
