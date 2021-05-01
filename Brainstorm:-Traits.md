@@ -44,6 +44,7 @@ This page lists possible traits that might appear for a class in the future. Som
 - trapsack - retaliate when stolen from
 - Potent Applications (ancient; apply lasts longer)
 - Darkness Clones (Ancient; clones are better)
+- sing multiple songs simultaneously
 
 # Warrior
 
