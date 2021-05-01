@@ -81,6 +81,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - buy orders for the market board (probably only potions, scrolls, ingots/bricks, and food)
 - improved leaderboard functionality: check where a particular character/account is sitting in the grand scheme. needs better leaderboard support.
 - Premium perks (silver shop): 
+  - genshin-style BP pass
   - portable tradeskill utilities? buy them for home instance?
   - consumables to summon temporary alchemist, zarn, shop, etc
   - home instance nodes to farm daily
