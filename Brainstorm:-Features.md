@@ -48,6 +48,7 @@ These ideas are 100% happening, but haven't been fully formulated yet:
 
 These ideas have neither been confirmed nor denied, but are up until there's either interest in them or they become necessary for some other reason.
 
+- show last death location somehow
 - pity timer: choose an item, and in X kills (their drop rate x2 probably) you will get one. pity timer needs to be reset at the npc. pity timer should cost item value * 100?
 - anti-script measures: for each spawner, after 2 hours 1.5 respawn +25% damage with random lair chance. After 3 2x respawn 50% damage boost. After 4 hours instant respawn 100% damage boost. 5 hours 250% damage boost double lair random chance. 6 hours 500% damage boost with double lair spawn at once chance.
 - more bag space in the form of "tabs" (the current silver implementation would change to a new tab). there would be pages of sack space instead of the one page. pages would still be 25. there would be quests to unlock or upgrade bag space.
