@@ -8,7 +8,8 @@
     name: char,
     gender: 'male',
     allegiance: 'Townsfolk',
-    baseclass: char
+    baseclass: char,
+    weapons: 'Axes'
   });
 });
 ```
