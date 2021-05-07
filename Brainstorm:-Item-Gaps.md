@@ -1,0 +1,4 @@
+- crossbow
+- shortbow
+- halberd
+- light armor (leather, etc)
