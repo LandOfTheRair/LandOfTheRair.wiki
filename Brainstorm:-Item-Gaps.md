@@ -1,4 +1,4 @@
 - crossbow
 - shortbow
-- halberd
+- halberd (defensive?)
 - light armor (leather, etc)
