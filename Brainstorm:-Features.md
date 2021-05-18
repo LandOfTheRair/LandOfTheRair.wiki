@@ -62,7 +62,6 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - scalable items (scale their stats with you)
 - Some form of offline progress, crafting, etc.
 - Achievements (like getting level X in a class, killing X boss, etc). Possibly, an account option to announce to discord.
-- A global player viewer (and also leaderboards, see below) (and also instanced dungeon leaderboards) that would let you view lockers, loadout (belt, pouch, sack, equipment) as well as vital stats about the character. Logging in could let you do things like move gear around lockers, etc? Possibly incorporate dungeon leaderboards in here. You should also be able to see the trade skill containers and their values for each char (ore, dust, etc). Could show market board items, offer market board search too.
 - Birthday gifts for characters on their birthdays.
 - Actual NPC schedules (maybe a day/night cycle to go along with this?)
    - If the day night cycle is done, there should be a dropdown in the top right when you click the timer to show "server time" "rair time" and "daily reset timer" - server time is GMT, rair time would be whatever arbitrary schedule, and the daily reset timer is what it is right now
@@ -72,11 +71,9 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - npcs grabbing items from the ground to dual-wield or throw from their offhand
 - An actual face (probably something silly like googly eyes) that shows different faces when poisoned, dead, alive, etc
 - LFG to get people in parties easier
-- diminishing returns for instanced dungeons
 - character loadout manager for quick swapping equipment sets
 - weather, allow weather changes. in certain areas, weather constantly casts spells on its tile. convert maze darkness to this!
 - add your own music (similar to debug spritesheets)
-- make sure lair npcs spawn with the same config every time (persist the config to the db when saving their spawner)
 - configurable training dummy (copy lairs, set stats individually, globally, apply buffs/debuffs)
 - buy orders for the market board (probably only potions, scrolls, ingots/bricks, and food)
 - improved leaderboard functionality: check where a particular character/account is sitting in the grand scheme. needs better leaderboard support.
@@ -113,7 +110,4 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 
 These ideas are on the chopping block, and will probably not be happening (but are kept here until a firm decision is made):
 
-- succor pouch (pouch just for succor - possibly, instead, succors do not take up any physical space and you can click to go to a place) **not keen on making another container just for this**
-- Key ring (pouch just for keys - possibly, instead, keys do not take up any space physically) **will be using keys sparingly where possible**
-- mail system **value add is too low**
-- key combining - store an array of all key ids a key represents, mash desc together? - maybe forge a set of keys for a zone **will be using keys sparingly where possible**
+- mail system **value add is too low** (would need to figure out dupes for characters to prevent mis-sending)
