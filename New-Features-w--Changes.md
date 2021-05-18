@@ -7,10 +7,6 @@
 
 lairs: lairs should spawn with multiple choices for item, items can have slightly different effects or stats, but should not be randomized. for example, a tonwin sword that gives +2 str and another that gives +2 dex. maybe add a small way to do cosmetics via css to slightly change the sprite visually. Maybe have some generic cosmetics like a small shimmer or glow or sparkle to signify different or rarer varieties.
 
-# Quest/World Changes
-
-- maps should have one or two rare spawns that can spawn at any normal spawner that appear after a lot of x kills for monsters (track this on map state). Should have unique drops for multiple classes
-
 # Open World Bosses
 
 - Defeating an open world boss should impact the world somehow (different spawns, safer areas, npc chatter that refers to killers, etc) 
@@ -77,15 +73,6 @@ new recipe drops can be things like X, but with +1 random stat (etc)
 take recipe ingredients from bags
 
 each craft tradeskill has an item they need to talk to (anvil, fountain, something) and clicking the npc box for it opens the tradeskill window
-
-# GM Commands
-
-- GM controls to toggle respawn speed, gold gain, etc. 
-- GM command to update content needs to pull new content and re-hash it (no more cache, no more storing it in DB)
-
-# Solokar
-
-- https://github.com/LandOfTheRair/dungeon
 
 # Achievement system
 
