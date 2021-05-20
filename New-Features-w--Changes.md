@@ -3,10 +3,6 @@
 
 - add transform spells ("become an avatar of X, +Y stats")
 
-# Items
-
-lairs: lairs should spawn with multiple choices for item, items can have slightly different effects or stats, but should not be randomized. for example, a tonwin sword that gives +2 str and another that gives +2 dex. maybe add a small way to do cosmetics via css to slightly change the sprite visually. Maybe have some generic cosmetics like a small shimmer or glow or sparkle to signify different or rarer varieties.
-
 # Open World Bosses
 
 - Defeating an open world boss should impact the world somehow (different spawns, safer areas, npc chatter that refers to killers, etc) 
@@ -15,64 +11,6 @@ lairs: lairs should spawn with multiple choices for item, items can have slightl
 # Reputation
 
 - get reputation rewards from npcs based on faction standing, including recipes
-
-# Tradeskills
-
-all: have maps for farming tradeskills for subs/clubhouse (separate/combined?)
-
-all tradeskills will have recipes now, which can be found and learned as skill goes up
- 
-pick 2 of 8
- 
-tradeskills:
- 
-- alchemy
- 
-unchanged. uses flowers and other resources to make potions
- 
-unique craft: potions
-self craft: refillable flask with bonus to class stat
- 
-- forging/survival/gathering (not sure on name)
- 
-used to create ingots used by other trade skills
-can tan creatures that can't otherwise be tanned
-rare chances to get more resources from nodes
- 
-- runewriting
- 
-craft trait scrolls from ink + paper - can learn to create if the scroll is consumed
- 
-eventually, rare ink drops or is crafted from flowers
- 
-unique craft: skill scrolls
-self craft: unique skill scrolls
- 
-- enchanting
- 
-create bricks that get slotted into items - enchanting brick + gem
-create weapons of types: staff, wand, totem, etc
- 
-unique craft: enchant bricks
-self craft: unique enhancement
- 
-- metalworking
- 
-create armor of types: main armor (heavy armor, heavy helms, heavy claws, heavy boots)
-
-recipe list / trainer recipes list based on skill level (lots of rare drops for recipes)
-
-level up like normal, show skill bar in recipe list with % to level
-
-show recipes that no longer give any skill
-
-add a "practice" recipe that consumes different materials based on your current skill level, and just increases skill a nominal amount (old: salvage molds / sell molds for coin so they aren't just thrown away?)
-
-new recipe drops can be things like X, but with +1 random stat (etc)
-
-take recipe ingredients from bags
-
-each craft tradeskill has an item they need to talk to (anvil, fountain, something) and clicking the npc box for it opens the tradeskill window
 
 # Achievement system
 
