@@ -23,10 +23,6 @@ The lobby would not create characters on a server, but for a particular data cen
 
 It is a simple form of sharding (neverwinter nights does this).
 
-### ModKit
-
-Mod kit should support generating a big YML file that contains all of the data for the mod, including some metadata.
-
 ## Confirmed and Upcoming
 
 These ideas are 100% happening, but haven't been fully formulated yet:
@@ -48,6 +44,7 @@ These ideas are 100% happening, but haven't been fully formulated yet:
 
 These ideas have neither been confirmed nor denied, but are up until there's either interest in them or they become necessary for some other reason.
 
+- heirloom gear, buy with axp
 - show last death location somehow
 - pity timer: choose an item, and in X kills (their drop rate x2 probably) you will get one. pity timer needs to be reset at the npc. pity timer should cost item value * 100?
 - anti-script measures: for each spawner, after 2 hours 1.5 respawn +25% damage with random lair chance. After 3 2x respawn 50% damage boost. After 4 hours instant respawn 100% damage boost. 5 hours 250% damage boost double lair random chance. 6 hours 500% damage boost with double lair spawn at once chance.
