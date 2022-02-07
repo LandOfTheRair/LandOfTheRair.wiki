@@ -92,6 +92,7 @@ This page lists possible traits that might appear for a class in the future. Som
 
 # Healer
 * Chance of healing someone as they die automatically
+* Chance of casting antidote or vision when using cure on someone
 * Chance of healing someone as they get hit automatically
 * Revive enemies to fight for you
 * Upgrade to revive: cast at people to target them from anywhere on screen
