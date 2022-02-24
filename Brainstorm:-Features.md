@@ -32,6 +32,7 @@ These ideas are 100% happening, but haven't been fully formulated yet:
 
 These ideas have neither been confirmed nor denied, but are up until there's either interest in them or they become necessary for some other reason.
 
+- twitch integration - what could it do?
 - heirloom gear, buy with axp
 - show last death location somehow
 - pity timer: choose an item, and in X kills (their drop rate x2 probably) you will get one. pity timer needs to be reset at the npc. pity timer should cost item value * 100?
