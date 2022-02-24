@@ -32,7 +32,13 @@ These ideas are 100% happening, but haven't been fully formulated yet:
 
 These ideas have neither been confirmed nor denied, but are up until there's either interest in them or they become necessary for some other reason.
 
+- locksmith npc that can open lockboxes, can be opened by a thief or an npc (for a fee) [ala zadnor / bozja]
+- npc that offers trade goods that are required for crafts to pad some crafting recipes
+- home instance, ability to farm nodes (bought with silver) daily among other things in a personal instance
 - twitch integration - what could it do?
+- ff12 gambit-style AI for pets
+- combo-classes like ffxiv dancer, monk, abilities that do different things based on stance (ffxiv sage)
+- ascension.gg style class picking server, where players can free pick all abilities
 - heirloom gear, buy with axp
 - show last death location somehow
 - pity timer: choose an item, and in X kills (their drop rate x2 probably) you will get one. pity timer needs to be reset at the npc. pity timer should cost item value * 100?
