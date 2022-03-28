@@ -14,16 +14,6 @@ Near the renegade camp, there exists another path further into the forest. Trekk
 
 A Steffen Outpost with destructible walls, the only way to get in. The Heniz are constantly assaulting.
 
-# Frozen Tower / Crypts
-[this map is in progress]
-
-* Reward: 3000 Silver
-* Player Level: 25-50
-
-Inspired by the Undead City of Cobrahn (c/o Kingdom of Drakkar), this would be an area that would provide slightly better loot depending on the floor you're on (there would be 5 floors). The theme would be frozen creatures, probably frozen undead types. Should probably also include giants. Gear would be a hodgepodge, including rare item drops from each of the specific creatures at each specific floor. Possibly also, it could be a small, self-contained city in the tower. Quests and puzzles are nice. 
-
-Could also be a crypt.
-
 # Yzalt Catacombs
 [this map is in progress]
 
