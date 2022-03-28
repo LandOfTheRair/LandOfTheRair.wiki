@@ -28,10 +28,3 @@ Inspired by the Norken Dungeon (c/o Kingdom of Drakkar), this would be a sprawli
 * Player Level: 30-40
 
 Similar to the maze that exists right now, this would be a "crazed maze" of sorts. It would feature similar lairs, different locations, a different maze.
-
-# Unknown Dungeon
-
-* Reward: 2000 Silver
-* Player Level: 15-20
-
-A dungeon with simple mechanics and multiple bosses. Should feature multiple treasure chests, multiple bosses, and some puzzles. No particular theme or placement in mind. Possibly random quests to complete in dungeon, like finding a random drop off of a particular uncommon spawn mob, or standing on X tiles at the same time to open a door.	
