@@ -1,0 +1,1 @@
+1. A quest where players can find a spellcast gem, and slowly upgrade it by doing more quests.
