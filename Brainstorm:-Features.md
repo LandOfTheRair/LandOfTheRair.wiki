@@ -14,6 +14,8 @@ This page lists some ideas that might be fun or interesting, but are backburnere
 ## Confirmed and Upcoming
 
 These ideas are 100% happening, but haven't been fully formulated yet:
+
+- Guilds.
 - Set Bonuses - items that work well in a set give a further bonus - sets should be restricted to at most 3 pieces so they don't ruin the horizontal progression of the game - possibly a jewelry, held item (weapon/shield), and armor item. this would let you mix and match sets for a good combo. also, sets could possibly drop in multiple pieces (so, an armor could drop, a boots could drop, gloves could drop - but only one of them would be needed for the set). set bonuses would be any 3 items, but more might exist in the set. There should be a new "set bonuses" yml file that contains all sets in the game, and the bonuses, for easy lookup. There isn't really a reason to attach them to the items themselves. The new yml file should have a reversed lookup though so when adding items up, it can be easily deduced what sets have how many pieces.
 - items that gain xp and have static growth. they can be raised at a trinket npc. also, this is the trinket slot, and will be unique to trinkets.
 - holiday events: Valentine's, St Patrick's, Easter, 4th of July, Halloween, Christmas, November, back to school, new years, all items should expire after 30 days, and all events should last 30 days. possible ideas:
@@ -27,6 +29,9 @@ These ideas are 100% happening, but haven't been fully formulated yet:
    - fourth of july (sei): confetti?
 - Player Housing. Home instance would have daily gathering nodes that provide better materials. Possibly also have home NPCs. Possibly, be able to have butler npc that can be renamed + can perform tasks like listing on the market, etc. Should be customizable in similar ways to guild halls.
 - Instanced Dungeon Leaderboards (from the time your party enters to the time it opens the chest area - score is recorded and associated with the player names who did the run. would need considerations like players that are overleveled facerolling the dungeon, etc, so maybe have a "best per 10 levels" bracket system)
+- get reputation rewards from npcs based on faction standing, including recipes
+- add achievements w/ points that can be used for stuff in game
+- Defeating an open world boss should impact the world somehow (different spawns, safer areas, npc chatter that refers to killers, etc) 
 
 ## Idea Pool
 
