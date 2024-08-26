@@ -17,6 +17,7 @@ possible "advanced" spells (obtained from prestige classes) - some should overwr
 - powerful, self-only buff spells
 - spells that augment physical attacks, possibly party wide (ie, bonus fire damage on physical hit)
 - mark target, all damage against it is increased by X% for Y rounds
+- add transform spells ("become an avatar of X, +Y stats")
 
 other things:
 - add actual AI to summons (follow, aggressive, defensive)
