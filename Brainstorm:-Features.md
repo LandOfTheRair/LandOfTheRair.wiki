@@ -39,7 +39,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 
 - gold sink: purchase instance upscale items that let you get X% better loot for X% more challenge
 - locksmith npc that can open lockboxes, can be opened by a thief or an npc (for a fee) [ala zadnor / bozja]
-- npc that offers trade goods that are required for crafts to pad some crafting recipes
+- loot boxes that require keys (black lion chest for example)
 - home instance, ability to farm nodes (bought with silver) daily among other things in a personal instance
 - twitch integration - what could it do?
 - ff12 gambit-style AI for pets
@@ -47,12 +47,10 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - ascension.gg style class picking server, where players can free pick all abilities
 - heirloom gear, buy with axp
 - show last death location somehow
-- pity timer: choose an item, and in X kills (their drop rate x2 probably) you will get one. pity timer needs to be reset at the npc. pity timer should cost item value * 100?
 - anti-script measures: for each spawner, after 2 hours 1.5 respawn +25% damage with random lair chance. After 3 2x respawn 50% damage boost. After 4 hours instant respawn 100% damage boost. 5 hours 250% damage boost double lair random chance. 6 hours 500% damage boost with double lair spawn at once chance.
 - more bag space in the form of "tabs" (the current silver implementation would change to a new tab). there would be pages of sack space instead of the one page. pages would still be 25. there would be quests to unlock or upgrade bag space.
 - a tablet interface
-- shouts for certain events like in pso2 (dying, dead, need healing, etc)
-- loot boxes that require keys (black lion chest for example)
+- auto-shouts for certain events like in pso2 (dying, dead, need healing, etc)
 - disintegrate, passwall, door. possible implementation: have a specific "passable" region, where you can interact with certain walls. if a wall is passable, it: can be made into a door (which is removed when the door is closed), can be walked through with passwall, and can be disintegrated or blasted (which changes the sprite for a while, makes it walkable, and makes it visible)
 - monsters casting power words and revive
 - item locks. you should be able to use a command to lock or unlock an item. if it's locked, people cannot enchant it, forge it, or alchemize (or any trade skill) without it being unlocked (unless they own the item). it should be prevented from going into the container by Container#canAddToContainer (only for trade skill containers), instead of requiring lock checks on all of the related functions.
