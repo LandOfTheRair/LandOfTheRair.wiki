@@ -37,6 +37,7 @@ These ideas are 100% happening, but haven't been fully formulated yet:
 
 These ideas have neither been confirmed nor denied, but are up until there's either interest in them or they become necessary for some other reason.
 
+- gold sink: purchase instance upscale items that let you get X% better loot for X% more challenge
 - locksmith npc that can open lockboxes, can be opened by a thief or an npc (for a fee) [ala zadnor / bozja]
 - npc that offers trade goods that are required for crafts to pad some crafting recipes
 - home instance, ability to farm nodes (bought with silver) daily among other things in a personal instance
