@@ -8,7 +8,7 @@ Whenever we host an event, of course we want to give away prizes. So, this page 
 * Custom gems. Possible effects include adding skills, good stats, or more.
 * Custom gear. This could be literally anything.
 * Unique rune scrolls. Could be effects that aren't normally found in game, or are found only on certain items, or are bigger boosts than exist in game.
-* Gold. Everyone likes gold.
+* Gold. Everyone likes gold. (item -> `Cashier's Cheque (1m)` - 10m, 100m, 1000m variants exist, too)
 * Silver. Silver will come in increments of, probably, 500. (item -> `Silver Pile`)
 * Permanent skill use items. Infinite identify, for example.
 * Enchantments or enchanting bricks.
