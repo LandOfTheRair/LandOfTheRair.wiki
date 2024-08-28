@@ -70,6 +70,18 @@ Fighter. Called periodically. Represents the hunger of Maji.
 
 ## Legends
 
+### Serena
+
+The architect. Rys. Created a tower.
+
+### Selen
+
+The architect's apprentice. Rys. Created a tower.
+
+### Solomon
+
+Keymaster.
+
 ### Maer
 
 Deity of light.
