@@ -30,7 +30,7 @@ Adding a new helper requires that you add one to the `server/src/helpers` area. 
 
 ## New Spell
 
-* Add a macro entry in `Content/stem` (fill in the `spell`, `trait`, `effect`, and `macro` as needed)
+* Add a macro entry in the modkit.
 * Add a skill entry in `server/helpers/game/skills` (this links the macro to the game)
 * Add a spell entry in `server/helpers/game/spells` (this links the spell to the game)
 * Add a spell entry in `server/helpers/game/effects` (if needed; this links the spell effect to the game)
@@ -40,6 +40,14 @@ Adding a new helper requires that you add one to the `server/src/helpers` area. 
 Adding a new entity is a bit of a process. You need to add it to the `server/src/models` folder, then to the `index.ts` file afterwards. The entity will then need to be attached to something else (probably account for shared data, or player for non-shared), which means the `accountDB.ts` file is where most hydrating/deflating logic will go.
 
 **NOTE**: There is no logic in models. They are only data storage. All logic is done in helpers.
+
+## New Player Class
+
+1. Add a new class in core->settings
+1. Add the new class to the BaseClass enum in game
+1. Make sure all instances of the BaseClass enum usage in game cover the new class
+1. Add a new trait tree for the class
+1. Update all auto generated content
 
 ## Synced Data
 
