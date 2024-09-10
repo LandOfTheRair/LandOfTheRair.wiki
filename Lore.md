@@ -98,6 +98,14 @@ Deity of sin.
 
 Deity of earth.
 
+### Rea
+
+Deity of leadership.
+
+### Ars
+
+Deity of nature.
+
 ### Anata, the Enchanter
 
 Royal mage. Part of the Great Expedition.
