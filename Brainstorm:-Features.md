@@ -15,7 +15,6 @@ This page lists some ideas that might be fun or interesting, but are backburnere
 
 These ideas are 100% happening, but haven't been fully formulated yet:
 
-- Guilds.
 - Set Bonuses - items that work well in a set give a further bonus - sets should be restricted to at most 3 pieces so they don't ruin the horizontal progression of the game - possibly a jewelry, held item (weapon/shield), and armor item. this would let you mix and match sets for a good combo. also, sets could possibly drop in multiple pieces (so, an armor could drop, a boots could drop, gloves could drop - but only one of them would be needed for the set). set bonuses would be any 3 items, but more might exist in the set. There should be a new "set bonuses" yml file that contains all sets in the game, and the bonuses, for easy lookup. There isn't really a reason to attach them to the items themselves. The new yml file should have a reversed lookup though so when adding items up, it can be easily deduced what sets have how many pieces.
 - items that gain xp and have static growth. they can be raised at a trinket npc. also, this is the trinket slot, and will be unique to trinkets.
 - holiday events: Valentine's, St Patrick's, Easter, 4th of July, Halloween, Christmas, November, back to school, new years, all items should expire after 30 days, and all events should last 30 days. possible ideas:
@@ -48,30 +47,26 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - heirloom gear, buy with axp
 - show last death location somehow
 - anti-script measures: for each spawner, after 2 hours 1.5 respawn +25% damage with random lair chance. After 3 2x respawn 50% damage boost. After 4 hours instant respawn 100% damage boost. 5 hours 250% damage boost double lair random chance. 6 hours 500% damage boost with double lair spawn at once chance.
-- more bag space in the form of "tabs" (the current silver implementation would change to a new tab). there would be pages of sack space instead of the one page. pages would still be 25. there would be quests to unlock or upgrade bag space.
 - a tablet interface
-- auto-shouts for certain events like in pso2 (dying, dead, need healing, etc)
 - disintegrate, passwall, door. possible implementation: have a specific "passable" region, where you can interact with certain walls. if a wall is passable, it: can be made into a door (which is removed when the door is closed), can be walked through with passwall, and can be disintegrated or blasted (which changes the sprite for a while, makes it walkable, and makes it visible)
 - monsters casting power words and revive
 - item locks. you should be able to use a command to lock or unlock an item. if it's locked, people cannot enchant it, forge it, or alchemize (or any trade skill) without it being unlocked (unless they own the item). it should be prevented from going into the container by Container#canAddToContainer (only for trade skill containers), instead of requiring lock checks on all of the related functions.
 - lockpickable treasure chests in dungeons 
 - scalable items (scale their stats with you)
 - Some form of offline progress, crafting, etc.
-- Achievements (like getting level X in a class, killing X boss, etc). Possibly, an account option to announce to discord.
 - Birthday gifts for characters on their birthdays.
 - Actual NPC schedules (maybe a day/night cycle to go along with this?)
    - If the day night cycle is done, there should be a dropdown in the top right when you click the timer to show "server time" "rair time" and "daily reset timer" - server time is GMT, rair time would be whatever arbitrary schedule, and the daily reset timer is what it is right now
 - Dungeon Difficulty Enhancements, one or more of:
   - Autoscaled Dungeons (when the party leader enters a dungeon, the party is locked, and the dungeon will scale in difficulty based on the number of players in the party - an average of 4 is assumed, so it scales down with 2, scales up with 6 - perhaps +- 12.5% stats per person gained or lost)
   - Dungeon Tiers (dungeons get scaled up based on the "tier" you want it to be - double, triple, etc the difficulty, more mechanics, etc)
+  - Dungeon modifiers (scale a dungeon up or down based on random modifiers)
 - npcs grabbing items from the ground to dual-wield or throw from their offhand
 - An actual face (probably something silly like googly eyes) that shows different faces when poisoned, dead, alive, etc
 - LFG to get people in parties easier
 - character loadout manager for quick swapping equipment sets
 - weather, allow weather changes. in certain areas, weather constantly casts spells on its tile. convert maze darkness to this!
-- add your own music (similar to debug spritesheets)
 - configurable training dummy (copy lairs, set stats individually, globally, apply buffs/debuffs)
-- buy orders for the market board (probably only potions, scrolls, ingots/bricks, and food)
 - improved leaderboard functionality: check where a particular character/account is sitting in the grand scheme. needs better leaderboard support.
 - Premium perks (silver shop): 
   - genshin-style BP pass
@@ -80,10 +75,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
   - home instance nodes to farm daily
   - purchase more max teleports per character?
   - RNG box that might contain temp alchemist, trade skill, etc (buy a key to open it)
-  - Regen Rock, buy for 100s or find randomly in the world
-- guild halls - Guilds could get their own instanced guild hall (which would requireGuild instead of requireParty on entrance). Buildings? Building levels? Crafters? Upgradeable? Possibly, guilds are account-wide instead of character-specific. It should be planned that there be multiple guild halls and a guild can choose one. Guilds have a bank that can hold gold, and they can spend gold to recruit merchants of varying types and qualities (for example, a basic potion vendor might cost 5000 gold + 100 / wk, but a better potion vendor would cost 50000 and 5000 / wk). Perhaps that can also pay to "excavate" more space in a guild hall, unlocking more space to place more merchants or trainers. Perhaps merchants just cost a lot to recruit, and you can buy upgrades for them? There could also be a tavern keep or some such that sells an undispellable 24h guild buff (one can only be active at a time, but there would be many, such as +10% XP, +10% AXP, +10% skill gain, etc). there should also be a guild manager npc here. allow people to pay for custom guild halls (if desired, otherwise they get default instance) and custom NPCs (20$ / npc, cost of hall depends on size). players could create custom npcs with custom shops, and have a custom guild currency that could only be used at their guild shop, which guild leaders could give out. guild leader can customize an in-game banner using limited html or whatever to let players view info about their guild at some kind of guild board or something? also, maybe to prevent issues with channel groups being limited to 50 channels, each guild gets its own category in discord + a couple of channels (will be annoying to mute each time a new guild is founded, though). more: https://github.com/LandOfTheRair/landoftherair-old/issues/915 - could take inspiration from lost ark, where there's guild research, weekly guild quests, guild donations, and a currency that's generated for both members and the guild that can be used to do cool stuff for both sides (including getting a guild shop with those currenices)
 - weekly leaderboards with varying rewards from the possible event list - should be automated and random, run from sunday-thursday, rewards claimable friday-saturday. leaderboards need to track a level range too, and possibly scale rewards based on level (otherwise a high level will just blep all over a little one). some stats should only count if target is within your level range (so big chars cant farm little creatures). Should have a hardcore option for leagues. two-week reset on statistic track for "two week leagues" 
-
 
 ## Future Holiday Ideas
 
@@ -93,7 +85,6 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 
 - Halloween
   - unlock old halloween gear (make it enchantable or upgradeable via new quests - could upgrade base stats or x/x)
-  - costumist which gives a buff that changes sprite
   - Some sort of boss fight
   - cosmetic involving pumpkin 🎃
   - Use the Witch for some brewing of some sort
@@ -107,5 +98,3 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 ## Chopping Block
 
 These ideas are on the chopping block, and will probably not be happening (but are kept here until a firm decision is made):
-
-- mail system **value add is too low** (would need to figure out dupes for characters to prevent mis-sending)
