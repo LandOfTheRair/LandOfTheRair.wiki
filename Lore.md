@@ -10,9 +10,9 @@ The continent of the humans - the Heniz, the Steffen. Home of the player startin
 
 The floating island. Strange creatures inhabit this island - humanoid, but yet, so strange - the Rys. Built the two towers that connect back to the world - one by Selen, the Watcher, and one by Serena, the Creator. A technologically advanced civilization filled with androids (or their equivalent, to what we can logistically manage to represent). Very intelligent people. The Craze descended upon Antania and Fiyau from here.
 
-## Fiayu
+## Elgun
 
-The amazons, the forests, the Fiyans. Connected to Risan via Serena's Tower. Heavily forested. The humanoids here are at peace with each other. Natural born hunters. Lots of wildlife, some of it tame, some of it Crazed. Very brutish, but not very smart.
+The amazons, the forests, the Elgians. Connected to Risan via Serena's Tower. Heavily forested. The humanoids here are at peace with each other. Natural born hunters. Lots of wildlife, some of it tame, some of it Crazed. Very brutish, but not very smart.
 
 ## Oceantis
 
@@ -105,6 +105,10 @@ Deity of leadership.
 ### Ars
 
 Deity of nature.
+
+### Cimmer
+
+Deity of treachery.
 
 ### Anata, the Enchanter
 
