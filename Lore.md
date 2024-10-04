@@ -68,11 +68,15 @@ Caster. Called periodically. Represents the rigidity of Terir.
 
 Fighter. Called periodically. Represents the hunger of Maji.
 
+### Mona
+
+Thief. Called periodically. Represents the treachery of Cimmer.
+
 ## Legends
 
 ### Serena
 
-The architect. Rys. Created a tower.
+The architect. Rys. Created a tree.
 
 ### Selen
 
