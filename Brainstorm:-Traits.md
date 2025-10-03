@@ -2,9 +2,9 @@ This page lists possible traits that might appear for a class in the future. Som
 
 # Mage
 
-* Chance of going invisible when attacking
-* X (33/66/100)% chance of gaining Y MP regen when you kill something
-* Magic Hammer (convert all energy damage to melee damage)
+- Chance of going invisible when attacking
+- X (33/66/100)% chance of gaining Y MP regen when you kill something
+- Magic Hammer (convert all energy damage to melee damage)
 - telepathy (show monsters out of range, direction indicator and maybe a transparent box?)
 - lightning ball moving aoe
 - prismatic bolt (low damage, but uses multiple elements per hit, maybe a magic missile upgrade)
@@ -16,16 +16,16 @@ This page lists possible traits that might appear for a class in the future. Som
 
 # Thief
 
-* Leech HP on backstab
-* Chance of backstab being an AoE
-* Chance of throw being an AoE
-* Chance of countering attacks after a missed backstab
-* Chance of not losing hide on backstab or assassinate (if the attack connects, or maybe if not)
-* Auto shadow meld
-* More shadow clones
-* Auto shadow clones
-* Hide from 1 tile further away
-* +Hide Regen based on mpregen (10% or so?)
+- Leech HP on backstab
+- Chance of backstab being an AoE
+- Chance of throw being an AoE
+- Chance of countering attacks after a missed backstab
+- Chance of not losing hide on backstab or assassinate (if the attack connects, or maybe if not)
+- Auto shadow meld
+- More shadow clones
+- Auto shadow clones
+- Hide from 1 tile further away
+- +Hide Regen based on mpregen (10% or so?)
 - incendiary bomb (3x3 fire aoe, 10 rounds)
 - caltrops (3x3 physical aoe, 10 rounds)
 - blur (+agi, +dodge, or negate X physical hits)
@@ -38,21 +38,21 @@ This page lists possible traits that might appear for a class in the future. Som
 
 # Warrior
 
-* stance enhancers
-* taunt enhancers
-* weapon specialty boosts (bladed, blunt?)
-* generic combat boosters?
-* Leech hp/mp on normal hit
-* innate damage reflect [monk]
-* Chance of AoE stunning on melee hit, single tile [monk]
-* X (33/66/100)% chance of gaining Y HP regen when you kill something
-* Chance of sundering armor (-X% AC/defense) on hit [maybe a skill for this]
-* Items that lower penalty of multi skills (boots for monk, gloves for general)
-* + Rage regen based on mpregen (10% or so?)
-* Sunder Defense - rip through armor
-* Retaliation - after blocking, increase offense/accuracy for a short time
-* Supersweep (Ancient, hit more targets)
-* Superstrike (Ancient, hit more targets)
+- stance enhancers
+- taunt enhancers
+- weapon specialty boosts (bladed, blunt?)
+- generic combat boosters?
+- Leech hp/mp on normal hit
+- innate damage reflect [monk]
+- Chance of AoE stunning on melee hit, single tile [monk]
+- X (33/66/100)% chance of gaining Y HP regen when you kill something
+- Chance of sundering armor (-X% AC/defense) on hit [maybe a skill for this]
+- Items that lower penalty of multi skills (boots for monk, gloves for general)
+- + Rage regen based on mpregen (10% or so?)
+- Sunder Defense - rip through armor
+- Retaliation - after blocking, increase offense/accuracy for a short time
+- Supersweep (Ancient, hit more targets)
+- Superstrike (Ancient, hit more targets)
 - disarm (debuff for disarmed, item is belted or stored on the debuff until it's over)
 - retaliation stance (reflect some physical damage, possibly add a physicalreflect stat)
 - restorative stance (channel self healing)
@@ -73,11 +73,11 @@ This page lists possible traits that might appear for a class in the future. Som
 
 
 # Healer
-* Chance of healing someone as they die automatically
-* Chance of casting antidote or vision when using cure on someone
-* Chance of healing someone as they get hit automatically
-* Revive enemies to fight for you
-* Upgrade to revive: cast at people to target them from anywhere on screen
+- Chance of healing someone as they die automatically
+- Chance of casting antidote or vision when using cure on someone
+- Chance of healing someone as they get hit automatically
+- Revive enemies to fight for you
+- Upgrade to revive: cast at people to target them from anywhere on screen
 - putridcloud (drop a poison aoe on 3x3 area, 10 rounds)
 - suncrown (+str/dex/fire resist [cancels moon cloak])
 - mooncloak (+int/wis/necrotic resist [cancels sun crown])
