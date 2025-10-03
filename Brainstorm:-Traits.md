@@ -103,7 +103,7 @@ This page lists possible traits that might appear for a class in the future. Som
 - mooncloak (+int/wis/necrotic resist [cancels sun crown])
 - sunfury (increases when self casts fire, charges to 100%, when hits, buffs offense, fire, healing)
 - moonrage (increases when self casts necrotic, charges to 100%, when hits, buffs defense, necrotic, healing)
-- augmentflesh (+flat damage resistance)
+- stoneflesh (+flat damage resistance)
 - powerstun (stun all enemies)
 - powerpoison (poison all enemies)
 - powerdisease (disease all enemies)
