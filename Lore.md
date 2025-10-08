@@ -137,3 +137,7 @@ Royal leader. Part of the Great Expedition.
 ### Cerist, the Arcanist
 
 Royal arcanist. Part of the Great Expedition.
+
+### Tai, the Barbarian
+
+Royal barbarian. Part of the Great Expedition.
