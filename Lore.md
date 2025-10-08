@@ -114,6 +114,10 @@ Deity of nature.
 
 Deity of treachery.
 
+### Yahmel
+
+Deity of creation.
+
 ### Anata, the Enchanter
 
 Royal mage. Part of the Great Expedition.
