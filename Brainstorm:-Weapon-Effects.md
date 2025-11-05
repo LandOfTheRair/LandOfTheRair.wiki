@@ -6,8 +6,6 @@ Weapon abilities need an ICD (internal cooldown) to prevent them from triggering
 - on kill, boost mgc
 - dmg+ vs enemies affected by elements or their bursts
 - dmg+ and def+ when X enemies nearby
-- heal on crit
-- regen on crit
 - when hp below X, dmg+
 - when hp above X, dmg+
 - dealing elemental damage increases other damages by X%
