@@ -1,6 +1,5 @@
 Weapon abilities need an ICD (internal cooldown) to prevent them from triggering too much.
 
-- charge up other elements on physical hit
 - increased damage vs enemy type
 - on kill, boost atk
 - on kill, boost mgc
