@@ -20,10 +20,3 @@ A Steffen Outpost with destructible walls, the only way to get in. The Heniz are
 * Player Level: 30-40
 
 Similar to the maze that exists right now, this would be a "crazed maze" of sorts. It would feature similar lairs, different locations, a different maze.
-
-# Church of Stone
-
-* Reward: 3000 silver
-* Player level: 45-50+
-
-A church of the old Risan faith, located in Elgun. Home to many stone creatures: Gargoyles, rockmen, etc. Some questgivers would be priests. If part of a quest where it's relevant, would represent "endurance".
