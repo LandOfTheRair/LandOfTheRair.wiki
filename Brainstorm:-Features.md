@@ -17,15 +17,6 @@ These ideas are 100% happening, but haven't been fully formulated yet:
 
 - Set Bonuses - items that work well in a set give a further bonus - sets should be restricted to at most 3 pieces so they don't ruin the horizontal progression of the game - possibly a jewelry, held item (weapon/shield), and armor item. this would let you mix and match sets for a good combo. also, sets could possibly drop in multiple pieces (so, an armor could drop, a boots could drop, gloves could drop - but only one of them would be needed for the set). set bonuses would be any 3 items, but more might exist in the set. There should be a new "set bonuses" yml file that contains all sets in the game, and the bonuses, for easy lookup. There isn't really a reason to attach them to the items themselves. The new yml file should have a reversed lookup though so when adding items up, it can be easily deduced what sets have how many pieces.
 - items that gain xp and have static growth. they can be raised at a trinket npc. also, this is the trinket slot, and will be unique to trinkets.
-- holiday events: Valentine's, St Patrick's, Easter, 4th of July, Halloween, Christmas, November, back to school, new years, all items should expire after 30 days, and all events should last 30 days. possible ideas:
-   - each event could have a specific map that opens up during the season
-   - holiday quests should be name+year so they reset every year
-   - easter (sei): Dungeons start to fill up with strange creatures that drop eggs. Eggs can be turned in for permanent stat boosts (to a limit), or traded for a piece of gear. possibly also easter-unique cosmetics.
-   - new years (sei, January): clock shield, party hats, wine, poppers, etc items.  cosmetic effect for confetti. Each class gets one unique party hat.
-   - valentines (sei): heart bow, arrow, heart items. possibly cosmetics (a heart shaped, glowing cosmetic). maybe a map where you have to shoot romeo with a specific, given cupid arrow (1 shot) and as a green tag, it starts some AI mechanic. might have to have a buff on the arrow. there could be quests to improve the bow in various ways (tier, offense, defense) by bringing various worldly items to various npcs. there could be a romeo/juliet thing where they're fighting for each other in a map and the arrow starts off the event chain.
-   - st patricks (sei): try beer, find pot of gold. leprechauns (green gnomes)? - trait: increase drop rate of rare items?, clover cosmetic?
-   - back to school (sei): gain int/wis bonuses based on event, something about a school.
-   - fourth of july (sei): confetti?
 - Instanced Dungeon Leaderboards (from the time your party enters to the time it opens the chest area - score is recorded and associated with the player names who did the run. would need considerations like players that are overleveled facerolling the dungeon, etc, so maybe have a "best per 10 levels" bracket system)
 - get reputation rewards from npcs based on faction standing, including recipes
 - Defeating an open world boss should impact the world somehow (different spawns, safer areas, npc chatter that refers to killers, etc) 
@@ -37,7 +28,6 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - gold sink: purchase instance upscale items that let you get X% better loot for X% more challenge
 - locksmith npc that can open lockboxes, can be opened by a thief or an npc (for a fee) [ala zadnor / bozja]
 - loot boxes that require keys (black lion chest for example)
-- home instance, ability to farm nodes (bought with silver) daily among other things in a personal instance
 - twitch integration - what could it do?
 - ff12 gambit-style AI for pets
 - combo-classes like ffxiv dancer, monk, abilities that do different things based on stance (ffxiv sage)
@@ -45,8 +35,6 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - heirloom gear, buy with axp
 - show last death location somehow
 - anti-script measures: for each spawner, after 2 hours 1.5 respawn +25% damage with random lair chance. After 3 2x respawn 50% damage boost. After 4 hours instant respawn 100% damage boost. 5 hours 250% damage boost double lair random chance. 6 hours 500% damage boost with double lair spawn at once chance.
-- a tablet interface
-- disintegrate, passwall, door. possible implementation: have a specific "passable" region, where you can interact with certain walls. if a wall is passable, it: can be made into a door (which is removed when the door is closed), can be walked through with passwall, and can be disintegrated or blasted (which changes the sprite for a while, makes it walkable, and makes it visible)
 - monsters casting power words and revive
 - item locks. you should be able to use a command to lock or unlock an item. if it's locked, people cannot enchant it, forge it, or alchemize (or any trade skill) without it being unlocked (unless they own the item). it should be prevented from going into the container by Container#canAddToContainer (only for trade skill containers), instead of requiring lock checks on all of the related functions.
 - lockpickable treasure chests in dungeons 
@@ -59,10 +47,8 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
   - Autoscaled Dungeons (when the party leader enters a dungeon, the party is locked, and the dungeon will scale in difficulty based on the number of players in the party - an average of 4 is assumed, so it scales down with 2, scales up with 6 - perhaps +- 12.5% stats per person gained or lost)
   - Dungeon Tiers (dungeons get scaled up based on the "tier" you want it to be - double, triple, etc the difficulty, more mechanics, etc)
   - Dungeon modifiers (scale a dungeon up or down based on random modifiers)
-- npcs grabbing items from the ground to dual-wield or throw from their offhand
 - An actual face (probably something silly like googly eyes) that shows different faces when poisoned, dead, alive, etc
 - LFG to get people in parties easier
-- character loadout manager for quick swapping equipment sets
 - weather, allow weather changes. in certain areas, weather constantly casts spells on its tile. convert maze darkness to this!
 - configurable training dummy (copy lairs, set stats individually, globally, apply buffs/debuffs)
 - improved leaderboard functionality: check where a particular character/account is sitting in the grand scheme. needs better leaderboard support.
