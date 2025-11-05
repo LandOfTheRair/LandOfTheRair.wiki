@@ -11,13 +11,8 @@ possible "advanced" spells (obtained from prestige classes) - some should overwr
 - blessing of fury (AC, damage absorption)
 - blessing of the X (+stats, +otherstat)
 - raw damage spells that do a lot of damage but have a cooldown
-- spells that increase the number of attacks you get per round (and general offensive capabilities like accuracy, offense)
-- spells that increase defense, damage reflect, damage absorption, ac
-- spells that straight up do X attacks at once, possibly to an area
-- powerful, self-only buff spells
 - spells that augment physical attacks, possibly party wide (ie, bonus fire damage on physical hit)
 - mark target, all damage against it is increased by X% for Y rounds
-- add transform spells ("become an avatar of X, +Y stats")
 
 other things:
 - add actual AI to summons (follow, aggressive, defensive)
