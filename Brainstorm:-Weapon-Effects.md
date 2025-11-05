@@ -11,8 +11,6 @@ Weapon abilities need an ICD (internal cooldown) to prevent them from triggering
 - dealing elemental damage increases other damages by X%
 - on kill, heal X% hp
 - on dmg, crit+ for X seconds
-- attacks have a chance of doing a chain lightning effect (spell on hit)
-- attacks have a chance of doing aoe damage (spell on hit)
 - on taking damage, generate energy shield
 - bonus damage vs enemies with less than X% HP
 - bonus damage vs enemies with more than X% HP
