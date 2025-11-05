@@ -14,14 +14,6 @@ Near the renegade camp, there exists another path further into the forest. Trekk
 
 A Steffen Outpost with destructible walls, the only way to get in. The Heniz are constantly assaulting.
 
-# Yzalt Catacombs
-[this map is in progress: Depths of Madness]
-
-* Reward: 3000 Silver
-* Player Level: 10-35
-
-Inspired by the Norken Dungeon (c/o Kingdom of Drakkar), this would be a sprawling dungeon (11 floors) that connects to Yzalt. It would start with plain crazed, move onto insanes, and then descend into madness - fiendish creatures that live in the darkness (lurkers, gargoyles, fiends), cave creatures (+ some caves here and there), and other things like "disciple(s)" [of ranata]. Maybe even have there be an ether source below yzalt, lava and the like. Maybe nagas. There should also be some puzzles down here, and some quests. There should be a big graveyard dedicated to the Apple War on the surface, which would have some creatures, a healer, and the crypt entrance.
-
 # Dark Maze
 
 * Reward: 3000 silver
